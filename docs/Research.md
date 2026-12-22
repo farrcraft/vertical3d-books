@@ -25,7 +25,7 @@ images break up the text.
 | Language | Settled by the owner: American English, and prose that does not read as AI-written. The `editorial` skill has the rules |
 | Typst as the layout tool | Tried on the sample spread, and it does what the design needs. [Design.md](Design.md) has the details |
 | Directory layout | In place, as [the README](../README.md#layout) lists it |
-| A sample spread as the first step | Built: `production/modeling/move-rotate-scale/`. Waiting for the owner's verdict on the style |
+| A sample spread as the first step | Built: `production/modeling/move-rotate-scale/`. The owner approved its look on 2026-12-21, so new topics follow it |
 | What stays in the vertical3d repository | Proposed |
 | Volume titles | Proposed. *Making Pictures with Vertical3D* replaces *The Art of Vertical3D*, which is close to the Maya book's title |
 
@@ -182,7 +182,5 @@ with a picture at each major step. Check each step against what the editor can d
 
 ## Questions for the owner
 
-The four asked here are answered in the table at the top. These are open:
-
-1. Does the sample spread have the right look?
-2. Are the working titles right?
+Those asked here are answered in the table at the top, except whether the working titles are right.
+[The roadmap](Roadmap.md#decisions) lists the decisions still open.

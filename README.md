@@ -39,7 +39,7 @@ node scripts/pictures.ts move-rotate-scale  # those whose path contains the text
 | `shared/models/` | Scenes several pictures use, as editor scripts |
 | `shared/fonts/`, `shared/icons/` | The only fonts a build uses, and the editor's icons |
 | `scripts/` | Fetching the tools, making the pictures, building the PDFs |
-| `docs/` | [Design.md](docs/Design.md), how to write a topic. [Research.md](docs/Research.md), the research behind the books |
+| `docs/` | [Roadmap.md](docs/Roadmap.md), what is left to do. [Design.md](docs/Design.md), how to write a topic. [Research.md](docs/Research.md), the research behind the books |
 
 ## License
 

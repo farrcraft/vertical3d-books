@@ -28,5 +28,4 @@ Each line under a chapter is one topic, and so one spread. Only what is marked *
 
 ## Next
 
-The still life workshop: modeled, lit and rendered, with a picture at each major step. It tests a
-topic longer than one spread, which the design does not have yet.
+[The roadmap](../docs/Roadmap.md) has the order to write these in.
