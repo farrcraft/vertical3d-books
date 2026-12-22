@@ -47,6 +47,12 @@ Aim for 300 pixels an inch: 600 pixels for a third of the page's width. A full-p
 The editor runs with its home directory in `out/home`, so making a picture neither reads nor changes
 your own settings and projects.
 
+`pictures.json`, beside each `pictures.ts`, records what every picture was made from. `npm run check`
+fails when the release, the model, the picture's entry, or the book's lights have changed since, or when
+an image was edited by hand. The script writes the file, so commit it with the images. Changing a model
+in `shared/models/` makes every picture that uses it out of date. A change to how `scripts/pictures.ts`
+runs the programs isn't noticed, so make the pictures again after one.
+
 ### What the editor cannot do from a script
 
 These hold for release 0.2.1. Each has a workaround in place, and is worth raising in vertical3d.
@@ -60,13 +66,11 @@ These hold for release 0.2.1. Each has a workaround in place, and is worth raisi
 
 ## Changing the release
 
-1. Change the version, address and digest in `scripts/tools.ts`, and the paths in
-   `scripts/lib/paths.ts` and `shared/models/tsconfig.json`.
-2. Change the release in each volume's `book.typ`, and in the README and CLAUDE.md.
-3. Make every picture, and look at each page.
-4. Read the release's changelog against the text.
+1. Change the version and digest in `shared/tools.json`, and run `node scripts/tools.ts`.
+2. Make every picture, and look at each page. `npm run check` fails until they are all made.
+3. Read the release's changelog against the text, and against the limits listed here and in the outlines.
 
 ## Typst
 
-The books use Typst 0.15.1. It has bleed with a PDF trim box, grids, placed content and drawing. Its
+The books use Typst, tried at 0.15.1. It has bleed with a PDF trim box, grids, placed content and drawing. Its
 HTML output is still marked experimental, so the books are PDFs and the website stays with mdBook.

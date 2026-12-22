@@ -1,0 +1,26 @@
+# Version updates for the actions and the npm packages. Each waits seven days after its release, so one
+# that is pulled or quickly patched never gets a pull request.
+#
+# Dependabot can't read shared/tools.json. Typst and Vertical3D are moved by hand, as docs/Design.md
+# describes.
+version: 2
+updates:
+  # every action is pinned to a commit, with its release in a comment, and an update moves both
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    cooldown:
+      default-days: 7
+    groups:
+      actions:
+        patterns: ["*"]
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+    cooldown:
+      default-days: 7
+    groups:
+      npm:
+        patterns: ["*"]

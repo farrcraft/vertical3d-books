@@ -31,18 +31,22 @@ jobs:
         node-version: 24
     - name: Install the type checker
       run: npm ci
-    # Vertical3D is about 300 MB to fetch. tools.ts holds every version and digest, so a change to it
-    # fetches them again
+    # Vertical3D is about 300 MB to fetch. The key covers the pinned versions and the script that
+    # unpacks them, so a change to either fetches them again
     - uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
       with:
         path: .tools
-        key: tools-${{ runner.os }}-${{ hashFiles('scripts/tools.ts') }}
+        key: tools-${{ runner.os }}-${{ hashFiles('shared/tools.json', 'scripts/tools.ts') }}
     - name: Fetch Typst and Vertical3D
       run: node scripts/tools.ts
     # the later steps run even when an earlier one fails, so one run reports everything
     - name: Prose
       if: ${{ !cancelled() }}
       run: node scripts/prose.ts
+    # that each committed picture is the one its script makes, by digest, without making it
+    - name: Pictures
+      if: ${{ !cancelled() }}
+      run: node scripts/pictures.ts --check
     - name: Types
       if: ${{ !cancelled() }}
       run: npm run typecheck

@@ -9,16 +9,22 @@
  * are written for each picture. Its home directory is out/home, so a run neither reads nor changes
  * the settings and projects of whoever runs it. A capture opens a window for a few seconds.
  *
- * Usage: node scripts/pictures.ts [part of a path, such as move-rotate-scale/images/wave]
+ * A pictures.json beside each pictures.ts records what every picture was made from and the file that
+ * came out. --check compares them without making anything, and fails if a picture is out of date, was
+ * edited by hand, is missing, or is no longer listed.
+ *
+ * Usage: node scripts/pictures.ts [part of a path, such as move-rotate-scale/images/wave] [--check]
  */
 
 import { spawnSync } from 'node:child_process';
+import { createHash } from 'node:crypto';
 import { copyFileSync, cpSync, existsSync, globSync, linkSync, mkdirSync, readdirSync, readFileSync, rmSync, symlinkSync, writeFileSync } from 'node:fs';
 import * as path from 'node:path';
 import process from 'node:process';
 import { pathToFileURL } from 'node:url';
+import { parseArgs } from 'node:util';
 
-import { OUT, ROOT, VERTICAL3D } from './lib/paths.ts';
+import { OUT, PINNED, ROOT, VERTICAL3D } from './lib/paths.ts';
 import type { Capture, Picture, Render, View } from './lib/picture.ts';
 
 const STAGE = path.join(OUT, 'stage');
@@ -80,10 +86,21 @@ function writeJson(file: string, value: unknown): void {
     writeFileSync(file, JSON.stringify(value, null, 2));
 }
 
-function writeScript(picture: Picture, last: string): string {
+/** The script the editor runs: the model, the picture's own commands, and for a render its export. */
+function sceneScript(picture: Picture): string {
     const model = readFileSync(path.join(ROOT, 'shared', 'models', `${picture.model}.ts`), 'utf8');
+    let last = '';
+    if (picture.kind === 'render') {
+        const { eye, fov } = picture.view;
+        const camera = { translation: eye, rotation: aim(picture.view), fov, extent: 5, near: 0.1, far: 100 };
+        last = `create.perspective.camera(${JSON.stringify(camera)});\nproject.export_scene({ file: 'scene.rib' });`;
+    }
+    return `${model}\n${picture.script}\n${last}\n`;
+}
+
+function writeScript(picture: Picture): string {
     const file = path.join(WORK, 'scene.ts');
-    writeFileSync(file, `${model}\n${picture.script}\n${last}\n`);
+    writeFileSync(file, sceneScript(picture));
     return file;
 }
 
@@ -107,7 +124,7 @@ function capture(picture: Capture, image: string): void {
     mkdirSync(path.join(HOME, 'Documents'), { recursive: true });
 
     const whole = path.join(WORK, 'window.png');
-    run('vertical3d.exe', ['--script', writeScript(picture, ''), '--capture', whole, '--capture-after', String(SETTLED)], whole);
+    run('vertical3d.exe', ['--script', writeScript(picture), '--capture', whole, '--capture-after', String(SETTLED)], whole);
     run('imagetool.exe', ['--silent', '--file', whole, '--outfile', image, '--crop', picture.crop.join(',')], image);
 }
 
@@ -147,10 +164,8 @@ function render(picture: Render, image: string): void {
     const project = path.join(WORK, 'project');
     rmSync(project, { recursive: true, force: true });
     mkdirSync(project, { recursive: true });
-    const { eye, fov } = picture.view;
-    const camera = { translation: eye, rotation: aim(picture.view), fov, extent: 5, near: 0.1, far: 100 };
     const exported = path.join(project, 'scene.rib');
-    const script = writeScript(picture, `create.perspective.camera(${JSON.stringify(camera)});\nproject.export_scene({ file: 'scene.rib' });`);
+    const script = writeScript(picture);
     run('vertical3d-headless.exe', ['--script', script, '--project', project], exported);
     const scene = path.join(WORK, 'scene.rib');
     writeFileSync(scene, relight(readFileSync(exported, 'utf8'), picture));
@@ -159,30 +174,89 @@ function render(picture: Render, image: string): void {
     copyFileSync(made, image);
 }
 
-const filter = (process.argv[2] ?? '').split(path.sep).join('/');
-const chosen: { picture: Picture; image: string }[] = [];
+/** What a pictures.json holds for each image. */
+interface Made {
+    /** The digest of everything that went into the picture. */
+    from: string;
+    /** The digest of the image itself. */
+    image: string;
+}
+
+/** An export with the lines relight() changes, so that a digest covers the book's lights and sampling. */
+const SAMPLE = 'Transform [1]\nWorldBegin\nLightSource "sample"\nSurface "matte"\n';
+
+function sha256(data: string | Uint8Array): string {
+    return createHash('sha256').update(data).digest('hex');
+}
+
+/** Changes when the release, the model, the picture's entry, or the book's own lighting does. */
+function madeFrom(picture: Picture): string {
+    const settings = picture.kind === 'capture' ? [picture.window, picture.crop, picture.view, SETTLED] : relight(SAMPLE, picture);
+    return sha256(JSON.stringify([PINNED.vertical3d.version, picture.kind, sceneScript(picture), settings]));
+}
+
+function readRecord(file: string): Record<string, Made> {
+    return existsSync(file) ? (JSON.parse(readFileSync(file, 'utf8')) as Record<string, Made>) : {};
+}
+
+const { values, positionals } = parseArgs({ allowPositionals: true, options: { check: { type: 'boolean' } } });
+const filter = (positionals[0] ?? '').split(path.sep).join('/');
+const chosen: { picture: Picture; image: string; record: string }[] = [];
+const problems: string[] = [];
 for (const list of globSync('{production,games}/**/pictures.ts', { cwd: ROOT }).toSorted()) {
     const { pictures } = (await import(pathToFileURL(path.join(ROOT, list)).href)) as { pictures: readonly Picture[] };
+    const directory = path.dirname(list);
+    const record = path.join(ROOT, directory, 'pictures.json');
     for (const picture of pictures) {
-        const image = path.join(path.dirname(list), 'images', picture.image);
+        const image = path.join(directory, 'images', picture.image);
         if (image.split(path.sep).join('/').includes(filter)) {
-            chosen.push({ picture, image });
+            chosen.push({ picture, image, record });
+        }
+    }
+    const listed = new Set(pictures.map((picture) => picture.image));
+    const onDisk = globSync('*', { cwd: path.join(ROOT, directory, 'images') });
+    for (const name of new Set([...onDisk, ...Object.keys(readRecord(record))])) {
+        if (!listed.has(name)) {
+            problems.push(`${path.join(directory, 'images', name)}: not in pictures.ts; delete it and its entry in pictures.json`);
         }
     }
 }
 if (chosen.length === 0) {
     throw new Error(`no picture's path contains "${filter}"`);
 }
-prepare();
-mkdirSync(WORK, { recursive: true });
-mkdirSync(HOME, { recursive: true });
-for (const { picture, image } of chosen) {
-    const target = path.join(ROOT, image);
-    mkdirSync(path.dirname(target), { recursive: true });
-    if (picture.kind === 'capture') {
-        capture(picture, target);
-    } else {
-        render(picture, target);
+
+if (values.check === true) {
+    for (const { picture, image, record } of chosen) {
+        const made = readRecord(record)[picture.image];
+        const file = path.join(ROOT, image);
+        if (!existsSync(file)) {
+            problems.push(`${image}: missing`);
+        } else if (made?.from !== madeFrom(picture)) {
+            problems.push(`${image}: out of date`);
+        } else if (made.image !== sha256(readFileSync(file))) {
+            problems.push(`${image}: not the file the script made`);
+        }
     }
-    console.log(image);
+    if (problems.length > 0) {
+        console.log(`${problems.join('\n')}\nMake a picture again with: node scripts/pictures.ts <part of its path>`);
+        process.exit(1);
+    }
+} else {
+    prepare();
+    mkdirSync(WORK, { recursive: true });
+    mkdirSync(HOME, { recursive: true });
+    for (const { picture, image, record } of chosen) {
+        const target = path.join(ROOT, image);
+        mkdirSync(path.dirname(target), { recursive: true });
+        // taken first, so an edit made while a slow render runs still shows as out of date
+        const from = madeFrom(picture);
+        if (picture.kind === 'capture') {
+            capture(picture, target);
+        } else {
+            render(picture, target);
+        }
+        const entries = { ...readRecord(record), [picture.image]: { from, image: sha256(readFileSync(target)) } };
+        writeJson(record, Object.fromEntries(Object.entries(entries).toSorted(([a], [b]) => (a < b ? -1 : 1))));
+        console.log(image);
+    }
 }

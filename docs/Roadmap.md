@@ -20,14 +20,7 @@ Delete an item when it is done. When a decision is made, record it where it appl
 
 ## 1. A repository that checks itself
 
-- [ ] Add Dependabot for actions and npm, as vertical3d does.
-- [ ] Protect `main`, and require the `check` workflow to pass.
-- [ ] Keep the Vertical3D version in one place. It is now repeated in `scripts/tools.ts`,
-      `scripts/lib/paths.ts`, `shared/models/tsconfig.json`, `production/book.typ`, the README,
-      CLAUDE.md, and the docs. Until then, have `npm run check` compare them.
-- [ ] Detect stale pictures. Record what each picture was made from (its entry in `pictures.ts`, its
-      model, and the release), and fail the check when that no longer matches. Making the pictures stays
-      a local job, because a capture opens the editor's window.
+Done. The `check` workflow runs on every pull request, and `main` requires it.
 
 ## 2. One complete path for a reader
 

@@ -9,7 +9,7 @@
     "tools": "node scripts/tools.ts",
     "pictures": "node scripts/pictures.ts",
     "build": "node scripts/build.ts",
-    "check": "node scripts/prose.ts && npm run typecheck",
+    "check": "node scripts/prose.ts && node scripts/pictures.ts --check && npm run typecheck",
     "typecheck": "tsc -p . && tsc -p shared/models"
   },
   "devDependencies": {
