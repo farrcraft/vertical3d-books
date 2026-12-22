@@ -1,0 +1,36 @@
+/** A place to look from, in the editor's right-handed world with Y up. */
+export interface View {
+    eye: [number, number, number];
+    lookAt: [number, number, number];
+    /** The field of view in degrees. */
+    fov: number;
+}
+
+interface Base {
+    /** The file written, in the images directory beside the topic's pictures.ts. */
+    image: string;
+    /** A model in shared/models, without its extension. It runs before the script. */
+    model: string;
+    /** Editor commands that turn the model into the scene shown. */
+    script: string;
+    view: View;
+}
+
+/** A frame of the editor's own window, cut down to the part under discussion. */
+export interface Capture extends Base {
+    kind: 'capture';
+    /** The window's size in pixels. A smaller window makes the handles larger beside the model. */
+    window: [number, number];
+    /** The rectangle kept, as x, y, width and height in the window's pixels. */
+    crop: [number, number, number, number];
+}
+
+/** A scene built in the editor, exported as RIB, relit here and rendered by moya. */
+export interface Render extends Base {
+    kind: 'render';
+    size: [number, number];
+    /** Objects cut out on white, or RIB of a set for the model to stand in. Default 'cut-out'. */
+    set?: 'cut-out' | { rib: string };
+}
+
+export type Picture = Capture | Render;

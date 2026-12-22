@@ -1,0 +1,19 @@
+{
+  "name": "vertical3d-books",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "tools": "node scripts/tools.ts",
+    "pictures": "node scripts/pictures.ts",
+    "build": "node scripts/build.ts",
+    "check": "node scripts/prose.ts && npm run typecheck",
+    "typecheck": "tsc -p . && tsc -p shared/models"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.2",
+    "typescript": "7.0.2"
+  }
+}
