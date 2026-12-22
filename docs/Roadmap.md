@@ -20,16 +20,8 @@ Delete an item when it is done. When a decision is made, record it where it appl
 
 ## 1. A repository that checks itself
 
-- [ ] Push `main`. The GitHub repository exists and is empty.
-- [ ] Add a `check` workflow, on pull requests and on pushes to `main`: `npm ci`, `npm run check`, then
-      both builds of Production. Upload the PDFs as artifacts so a reviewer can open them.
-  - Use a Windows runner, because `scripts/tools.ts` fetches Windows programs.
-  - Check out with LFS, or the build gets pointer files in place of pictures. Look up the LFS bandwidth
-    allowance first, since every run downloads the pictures.
-  - Cache `.tools/`. The Vertical3D archive is about 300 MB, and the type check needs only
-    `editor.d.ts` from it.
-- [ ] Pin actions to a commit and add Dependabot for actions and npm, as vertical3d does.
-- [ ] Protect `main` once the workflow passes.
+- [ ] Add Dependabot for actions and npm, as vertical3d does.
+- [ ] Protect `main`, and require the `check` workflow to pass.
 - [ ] Keep the Vertical3D version in one place. It is now repeated in `scripts/tools.ts`,
       `scripts/lib/paths.ts`, `shared/models/tsconfig.json`, `production/book.typ`, the README,
       CLAUDE.md, and the docs. Until then, have `npm run check` compare them.
