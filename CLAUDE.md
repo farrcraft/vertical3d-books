@@ -6,10 +6,10 @@ the layout. Read [docs/Design.md](docs/Design.md) before writing or changing a t
 ## Rules
 
 - **The books describe the pinned release**, not vertical3d's working tree. Check a fact against the
-  release: its files are in `.tools/vertical3d-0.2.1/`, and its manual is
-  `git show v0.2.1:docs/manual/...` in a vertical3d clone. The location of that clone varies, so ask.
+  release: `shared/tools.json` names it, its files are in `.tools/vertical3d/`, and its manual is
+  `git show v<version>:docs/manual/...` in a vertical3d clone. The location of that clone varies, so ask.
 - **Every picture is made by a script.** Never edit an image in `images/`. Change the topic's
-  `pictures.ts` and make it again.
+  `pictures.ts` and make it again, which also updates the `pictures.json` beside it. Commit both.
 - **Look at the page.** After a change, run `node scripts/build.ts --png` and view the pages in
   `out/pages/`. A build that succeeds can still have a clipped label or a gap.
 - **A topic is exactly two pages.** The build stops if it is not.
@@ -21,5 +21,5 @@ the layout. Read [docs/Design.md](docs/Design.md) before writing or changing a t
 - **Do not copy pages or pictures from other books**, including *The Art of Maya*.
 - The reference film, `vertical3d-v1-reference-project`, may supply scenes once it has assets.
 
-Run `npm run check` before a commit. It checks the spelling and stock phrases a word list can catch, then
-type-checks the TypeScript. It needs `node scripts/tools.ts` to have run.
+Run `npm run check` before a commit. It checks the spelling and stock phrases a word list can catch, looks
+for pictures that are out of date, then type-checks the TypeScript. It needs `node scripts/tools.ts` to have run.

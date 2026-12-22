@@ -8,5 +8,5 @@
     "noUncheckedIndexedAccess": true,
     "moduleDetection": "force"
   },
-  "include": ["*.ts", "../../.tools/vertical3d-0.2.1/data/vertical3d/scripts/editor.d.ts"]
+  "include": ["*.ts", "../../.tools/vertical3d/data/vertical3d/scripts/editor.d.ts"]
 }

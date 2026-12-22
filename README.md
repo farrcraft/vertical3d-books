@@ -10,7 +10,7 @@ volumes that share one design.
 
 The reference manual stays in the vertical3d repository, and is published at
 https://farrcraft.github.io/vertical3d/. These books teach, and link to it for the details. They
-describe one release of Vertical3D, currently **0.2.1**.
+describe one release of Vertical3D, the one pinned in [shared/tools.json](shared/tools.json).
 
 ## Build a volume
 
@@ -28,6 +28,7 @@ The pictures are committed, so a build does not make them. To make them again:
 ```
 node scripts/pictures.ts                    # every picture
 node scripts/pictures.ts move-rotate-scale  # those whose path contains the text
+node scripts/pictures.ts --check            # make nothing, and list the pictures that are out of date
 ```
 
 ## Layout
@@ -38,6 +39,7 @@ node scripts/pictures.ts move-rotate-scale  # those whose path contains the text
 | `shared/design/` | The page design both volumes use |
 | `shared/models/` | Scenes several pictures use, as editor scripts |
 | `shared/fonts/`, `shared/icons/` | The only fonts a build uses, and the editor's icons |
+| `shared/tools.json` | The versions of Typst and Vertical3D, and nowhere else |
 | `scripts/` | Fetching the tools, making the pictures, building the PDFs |
 | `docs/` | [Roadmap.md](docs/Roadmap.md), what is left to do. [Design.md](docs/Design.md), how to write a topic. [Research.md](docs/Research.md), the research behind the books |
 

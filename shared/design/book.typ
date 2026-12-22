@@ -13,8 +13,11 @@
 #let bleed = if print { 0.125in } else { 0in }
 #let band = 0.42in
 
+/// The Vertical3D release the books describe.
+#let release = json("/shared/tools.json").vertical3d.version
+
 /// The whole volume.
-#let volume(title: none, subtitle: none, release: none, body) = {
+#let volume(title: none, subtitle: none, body) = {
   set document(title: title)
   set page(
     width: 8in,
