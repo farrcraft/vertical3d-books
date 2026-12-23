@@ -11,6 +11,6 @@
   page is five cubes and a cylinder. Its visor is a face that was inset and pushed back into the head,
   and its hands are faces pulled out of the ends of its arms.
 
-  This chapter covers the operations behind that robot, starting with how to put a part where you want
-  it.
+  This chapter covers the operations behind that robot, starting with what you can add to a scene and
+  how to select it.
 ]

@@ -26,7 +26,7 @@ Done. The `check` workflow runs on every pull request, and `main` requires it.
 
 The aim is that someone who has never opened the editor can finish a picture with this book alone.
 
-- [ ] Finish **Modeling**: primitives and selecting, extrude and inset, split and merge, and smooth, sharp,
+- [ ] Finish **Modeling**: extrude and inset, split and merge, and smooth, sharp,
       and creased.
 - [ ] Add painting a color to the Modeling outline. Release 0.2.1 has it, and with no materials in the
       editor it is the only way to color a mesh there.

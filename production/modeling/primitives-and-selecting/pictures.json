@@ -1,0 +1,58 @@
+{
+  "apart.png": {
+    "from": "ed467979f5ccfddf89e356c393de2f964392ed01438d269469ca1572c3dce386",
+    "image": "f16762c25e4939513fbac603056a83ad4b92d327a396b108680ca0f0e38b4009"
+  },
+  "band-arm.png": {
+    "from": "8cfaa33243b782419b0a993eb0e561aedf2af9a853e9f63a60153530f56c25cd",
+    "image": "c32712bc976e924c2946ae4a93910adcb015d5e52e210dc762ac47fbd1cb8c8b"
+  },
+  "band-none.png": {
+    "from": "3cc5069e6ff45e79ff9b2951d1fa0e6844fc00a596f815c4af6c9ca95dae2c9f",
+    "image": "8f20854d491f92713449610ba813c514f5c506e4b1875377ac07ed385051866a"
+  },
+  "cone.png": {
+    "from": "d8ee9ce1b9cae05643de008947c10586a8d45556c699046cdcf6bac87ef1f84b",
+    "image": "7a32b05d3981f8ebb98a3babcd05b6eb65b84c1ca412bbb1805440d01085f819"
+  },
+  "cube.png": {
+    "from": "3729b07928b5866caef1403690d4a1d6071b69d79015f006c32d5dee32cf94b2",
+    "image": "791af035eb0b0d7f09ba6c8bf97c88f202a424e34520da9dc193b227bc002c7c"
+  },
+  "cylinder.png": {
+    "from": "80712ebeeead78ff1b5eac9ccfb5619193f3611a5dd370b46681dae1281c7916",
+    "image": "1609bb403797f85f97c445f7a4728bf316049dd8e542226d0743bc3e105b6be6"
+  },
+  "mask-edge.png": {
+    "from": "1242a2b6c37a40f29d30131d02d4c0ed0b5c882675cef2879aa73fcfa5052204",
+    "image": "359fd537ad9121b9f3dfcbc38d50524b704ea94547a2bf61a3580083bd66971b"
+  },
+  "mask-face.png": {
+    "from": "657e361a38e6175c278f2b7de11f85c7bc2fefb318f3c9de91402cb584299c04",
+    "image": "8b36c199ef8ed1c0f4078287eb6e1b0ca2fc780afb280de6c1c4c0816dfd9b7c"
+  },
+  "mask-object.png": {
+    "from": "b0fcdc0f270d778d5546d50bdd6b89d28cda92cd794101e5dce26c793b112373",
+    "image": "d52861d5fb0d138abbd0528fff85a76c344fe52f70f0036bd719f76a1955e01a"
+  },
+  "mask-vertex.png": {
+    "from": "0c6213586c270412d26b3a7bc117a742b02ec68c92773add6154b3aaf5e3a905",
+    "image": "4ea1dabcffe69225eae25d6b0b5d534978734b71aa1dcf0ed89b2ef835882f64"
+  },
+  "open-render.png": {
+    "from": "367f97517e3e1f2afe379230bc7edd4262d15ce17c9875700aa8cbbee8ca8f9d",
+    "image": "4a0fce8f9f585016d5e7091307626d010c801e3d9ff357f3b00503ca9dca86e1"
+  },
+  "open-view.png": {
+    "from": "631806d81414b24df7c3030a8c0a4fe6faf2c314298477947b9a04b2f6ddbd14",
+    "image": "b153c1394baad1972d6461c7a29f23812cfca85fb7f9262eea32d4fa4c13f24e"
+  },
+  "plane.png": {
+    "from": "378b2f36f84911e192c9d64d8ae307299e18965e1a037d497380c515e28451ef",
+    "image": "cbb4f160963b339277cabca8f521b567a51996d31bd06bfc9eb5eaf6297a81c1"
+  },
+  "stacked.png": {
+    "from": "923db86f981e043bbb81d0f7a143edb06898de2160ae95fbb9325aac7930b4ff",
+    "image": "c2c3092fc51cd650e63f707983aaadce269a1452421b11039cd8b75cabfd985b"
+  }
+}
