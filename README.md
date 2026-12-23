@@ -14,7 +14,7 @@ describe one release of Vertical3D, the one pinned in [shared/tools.json](shared
 
 ## Build a volume
 
-You need Windows, Node 24 and Git LFS.
+You need Windows, Node 26, and Git LFS.
 
 ```
 npm ci
