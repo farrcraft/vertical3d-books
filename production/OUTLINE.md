@@ -8,7 +8,7 @@ Each line under a chapter is one topic, and so one spread. Only what is marked *
 2. **Modeling** (opening drafted)
    - Primitives and selecting: **drafted**
    - Move, rotate and scale: **drafted**
-   - Extrude and inset
+   - Extrude and inset: **drafted**
    - Split and merge
    - Smooth, sharp and creased
 3. **The scene**: names, groups and shared shapes; curves; the four views

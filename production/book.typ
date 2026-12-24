@@ -8,3 +8,4 @@
 #include "modeling/chapter.typ"
 #include "modeling/primitives-and-selecting/topic.typ"
 #include "modeling/move-rotate-scale/topic.typ"
+#include "modeling/extrude-and-inset/topic.typ"
