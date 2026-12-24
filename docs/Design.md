@@ -39,7 +39,8 @@ A topic's `pictures.ts` lists what to make. There are two kinds.
 - **A capture** is the editor's own window, cropped. Use a window about 900 pixels wide: the handles are
   a fixed size in pixels, so a larger window makes them small on the page.
 - **A render** builds the scene in the editor, exports it as RIB, and renders it with moya under the
-  book's lights. It is cut out on white unless it names a set of its own.
+  book's lights. It is cut out on white unless it names a set of its own. Anything without a material
+  gets the book's slightly glossy surface. No picture has used one of the editor's materials yet.
 
 Aim for 300 pixels an inch: 600 pixels for a third of the page's width. A full-page picture is made at
 150 for now, because moya takes minutes on it.
@@ -55,7 +56,7 @@ runs the programs isn't noticed, so make the pictures again after one.
 
 ### What the editor cannot do from a script
 
-These hold for release 0.2.1. Each has a workaround in place, and is worth raising in vertical3d.
+These hold for release 0.3.0. Each has a workaround in place, and is worth raising in vertical3d.
 
 | Missing | Workaround |
 |---|---|
@@ -67,8 +68,10 @@ These hold for release 0.2.1. Each has a workaround in place, and is worth raisi
 ## Changing the release
 
 1. Change the version and digest in `shared/tools.json`, and run `node scripts/tools.ts`.
-2. Make every picture, and look at each page. `npm run check` fails until they are all made.
-3. Read the release's changelog against the text, and against the limits listed here and in the outlines.
+2. Export a scene as RIB from both releases and compare the files. `relight()` in `scripts/pictures.ts`
+   edits the export, and 0.3.0 changed the line that sets the surface.
+3. Make every picture, and look at each page. `npm run check` fails until they are all made.
+4. Read the release's changelog against the text, and against the limits listed here and in the outlines.
 
 ## Typst
 

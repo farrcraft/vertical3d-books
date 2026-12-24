@@ -5,7 +5,7 @@ volumes that share one design.
 
 | Volume | For | State |
 |---|---|---|
-| [Production](production/OUTLINE.md) | Artists using the editor and moya, the renderer | A sample: one chapter opening and one topic |
+| [Production](production/OUTLINE.md) | Artists using the editor and moya, the renderer | A sample: one chapter opening and two topics |
 | [Games](games/OUTLINE.md) | Developers writing a game with the api libraries | An outline |
 
 The reference manual stays in the vertical3d repository, and is published at

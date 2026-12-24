@@ -47,6 +47,12 @@ Scale 3 3 1
 Light "PxrRectLight" "key" "float intensity" [9]
 TransformEnd`;
 
+/** The export's line that gives every item no material, which moya follows in place of any Surface. */
+const NO_MATERIAL = /^Attribute "moya" "uniform string materials" \[ "" \]$/m;
+
+/** The book's surface, for items that wear no material of their own. */
+const SURFACE = 'Surface "plastic" "Ks" [0.35] "roughness" [0.25]';
+
 /** Makes out/stage: links to the release's files, and a data directory that can be changed. */
 function prepare(): void {
     if (!existsSync(VERTICAL3D)) {
@@ -142,7 +148,10 @@ function relight(exported: string, picture: Render): string {
     if (camera === undefined || world === undefined) {
         throw new Error(`the export for ${picture.image} has no camera or no world`);
     }
-    const objects = world.replace(/^LightSource .*$/gm, '').replace('Surface "matte"', 'Surface "plastic" "Ks" [0.35] "roughness" [0.25]');
+    if (!NO_MATERIAL.test(world)) {
+        throw new Error(`the export for ${picture.image} has no line to put the book's surface in place of`);
+    }
+    const objects = world.replace(/^LightSource .*$/gm, '').replace(NO_MATERIAL, SURFACE);
     const set = picture.set ?? 'cut-out';
     return [
         'version 3.03',
@@ -183,7 +192,7 @@ interface Made {
 }
 
 /** An export with the lines relight() changes, so that a digest covers the book's lights and sampling. */
-const SAMPLE = 'Transform [1]\nWorldBegin\nLightSource "sample"\nSurface "matte"\n';
+const SAMPLE = 'Transform [1]\nWorldBegin\nLightSource "sample"\nAttribute "moya" "uniform string materials" [ "" ]\n';
 
 function sha256(data: string | Uint8Array): string {
     return createHash('sha256').update(data).digest('hex');
