@@ -12,19 +12,23 @@ Each line under a chapter is one topic, and so one spread. Only what is marked *
    - Split and merge
    - Smooth, sharp and creased
 3. **The scene**: names, groups and shared shapes; curves; the four views
-4. **Light**
-5. **Camera**
-6. **Animation**: keys and the timeline; the graph editor
-7. **Rendering**: quality and time; batches
-8. **Workshops**: a still life; a product shot in glass; a short animation
-9. **Recipes**: one-page answers, such as softening a shadow or removing fireflies
-10. **Glossary and index**
+4. **Materials**: giving a mesh a material; a material for some of its faces; images and texture sets;
+   building a pattern
+5. **Light**
+6. **Camera**
+7. **Animation**: keys and the timeline; the graph editor
+8. **Rendering**: quality and time; batches
+9. **Workshops**: a still life; a product shot in glass; a short animation
+10. **Recipes**: one-page answers, such as softening a shadow or removing fireflies
+11. **Glossary and index**
 
 ## Limits to plan around
 
-- The editor has no materials in release 0.2.1. They are being built, so a Materials chapter waits for
-  the release that has them. The glass workshop waits too, or is written in RIB.
+These hold for release 0.3.0.
+
 - No command deletes an item, and the cylinder and cone have no end caps.
+- A shaded view shows only a material's base color, so pictures of materials have to be renders or
+  captures of a rendered view.
 
 ## Next
 

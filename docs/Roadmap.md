@@ -14,6 +14,7 @@ Delete an item when it is done. When a decision is made, record it where it appl
 | How is a topic longer than one spread laid out? | Workshops | Let a workshop run to any even number of pages, and keep the two-page rule for topics |
 | What goes in the first release? | Milestone 3 | Getting started, Modeling, and the still life, published as a preview |
 | How are books versioned? | Milestone 3 | A version for each volume, tagged `production-v0.1.0`. The cover names the Vertical3D release |
+| Where does painting a color go, now that the editor has materials? | Milestone 2 | In Materials, beside giving a mesh a material. A material hides the paint on the faces that wear it |
 | Are the working titles right? | Milestone 3 | Settle them before the first PDF is public |
 | Is there a printed edition to buy, and from which printer? | Milestone 5 | Wait until the volume is nearly complete |
 | Which game runs through Games? | Milestone 6 | Wait for Production's first release |
@@ -28,8 +29,6 @@ The aim is that someone who has never opened the editor can finish a picture wit
 
 - [ ] Finish **Modeling**: extrude and inset, split and merge, and smooth, sharp,
       and creased.
-- [ ] Add painting a color to the Modeling outline. Release 0.2.1 has it, and with no materials in the
-      editor it is the only way to color a mesh there.
 - [ ] Write **Getting started**: install, a tour of the window, a first render.
 - [ ] Design the workshop layout, then write the **still life** workshop, with a picture at each major
       step.
@@ -60,11 +59,13 @@ The aim is that someone who has never opened the editor can finish a picture wit
 
 ## 4. The rest of Production
 
-- [ ] **The scene**, **Light**, **Camera**, **Animation**, and **Rendering**, in that order. Light and
-      Camera have no topics in the outline yet.
+- [ ] **The scene**, **Materials**, **Light**, **Camera**, **Animation**, and **Rendering**, in that
+      order. Light and Camera have no topics in the outline yet.
+- [ ] Before writing Materials, make one test picture of a mesh that wears a material. The picture script
+      hasn't been tried with one.
 - [ ] Add moving work in and out to the outline: importing glTF and USD, and exporting glTF, USD, and RIB.
-      Release 0.2.1 exports all three, and Games needs the glTF topic.
-- [ ] The short animation workshop.
+      Release 0.3.0 exports all three, and Games needs the glTF topic.
+- [ ] The glass workshop, once Materials is written, and the short animation workshop.
 - [ ] **Recipes**, collected while writing the chapters.
 - [ ] A glossary and an index. Mark index terms from the first chapter on, since adding them to finished
       pages means reading the whole book again.
@@ -73,7 +74,6 @@ These wait for something outside this repository:
 
 | Topic | Waits for |
 |---|---|
-| Materials, and the glass workshop if it is not written in RIB | A release whose editor has materials |
 | Scenes from the reference film | `vertical3d-v1-reference-project` having assets |
 | Simpler capture scripts | The gaps listed in [Design.md](Design.md#what-the-editor-cannot-do-from-a-script). File them as vertical3d issues now |
 
