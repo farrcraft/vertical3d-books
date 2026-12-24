@@ -9,3 +9,4 @@
 #include "modeling/primitives-and-selecting/topic.typ"
 #include "modeling/move-rotate-scale/topic.typ"
 #include "modeling/extrude-and-inset/topic.typ"
+#include "modeling/split-and-merge/topic.typ"
