@@ -1,0 +1,14 @@
+{
+  "first-start.png": {
+    "from": "0dda187785d0608672ac556387d71ba2afcd356d9a95f6782c2759ef03e65951",
+    "image": "716d6be110391cc2caa21e2fd7fa010a54326a07ff82a5ea6fcae55f108f1665"
+  },
+  "robot-close.png": {
+    "from": "7993e2f4e4820b4526b725646a1c0247ea89282cfe7fefbf4a215e668591620c",
+    "image": "436caf0beab0e74f950977602a307376a4c34e605c85c05db28822c51d23ae0e"
+  },
+  "robot-far.png": {
+    "from": "11f1165969083a7e9df064eb8078f8855cbb38a88a11bbb75e1930c259858409",
+    "image": "46ebd3524a7cb0a17274d37a3ee0a6b5f49218ea903911d5b0c0040e4686ab1e"
+  }
+}

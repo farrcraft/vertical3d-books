@@ -125,7 +125,7 @@
     column-gutter: 0.1in,
     align: horizon,
     panel([Try it: make the robot wave], accent: accent)[
-      Start the editor with `--script` and this book's `robot.ts`, then:
+      Open this book's robot, as "Install" in chapter 1 shows, then:
 
       + Press #key("5") for the Object mask. In the Front view, click the arm on the right.
       + Press #key("E"). Drag the blue ring until the hand points up and out.

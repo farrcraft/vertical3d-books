@@ -23,6 +23,8 @@ export interface Capture extends Base {
     window: [number, number];
     /** The rectangle kept, as x, y, width and height in the window's pixels. */
     crop: [number, number, number, number];
+    /** 'shipped' for the areas a new user sees, with their own views. Default 'one-view', the Perspective view alone. */
+    layout?: 'one-view' | 'shipped';
 }
 
 /** A scene built in the editor, exported as RIB, relit here and rendered by moya. */

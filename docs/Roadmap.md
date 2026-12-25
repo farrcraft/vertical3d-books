@@ -28,18 +28,16 @@ Done. The `check` workflow runs on every pull request, and `main` requires it.
 The aim is that someone who has never opened the editor can finish a picture with this book alone.
 
 - [x] Finish **Modeling**.
-- [ ] Write **Getting started**: install, a tour of the window, a first render.
+- [ ] Finish **Getting started**. A tour of the window and a first render are left.
 - [ ] Design the workshop layout, then write the **still life** workshop, with a picture at each major
       step.
-- [ ] Give readers the files the text mentions. "Move, rotate, and scale" tells them to start the editor
-      with this book's `robot.ts`, and nothing says where to get it.
 
 ## 3. The first release
 
 **The book needs**
 
 - [ ] A cover, a copyright and license page, and a table of contents. The volume now goes from a plain
-      title page straight to chapter 2.
+      title page straight to chapter 1.
 - [ ] Alt text on every picture and icon. Typst's `--pdf-standard ua-1` build fails without it. Once it
       passes, make it the screen build's standard so that a missing one stops the build.
 - [ ] A line saying where to report a mistake, and an issue template to receive it.
@@ -49,7 +47,8 @@ The aim is that someone who has never opened the editor can finish a picture wit
 - [ ] `CHANGELOG.md`, with a section for each volume's versions.
 - [ ] A `release` workflow, started by a tag such as `production-v0.1.0`. It runs the checks, builds the
       screen PDF, and creates a GitHub release with the PDF, a zip of the volume's models, and the
-      changelog section as its notes. vertical3d's `release.yml` is the pattern, including its
+      changelog section as its notes. "Install" sends readers to `shared/models` for `robot.ts`, so point it
+      at the zip then. vertical3d's `release.yml` is the pattern, including its
       attestation of the files.
 - [ ] The print PDF stays out of releases until milestone 5, so nobody prints from an unchecked file.
 - [ ] `docs/Releasing.md`: look at every page, read the text against the pinned manual, tag, then download

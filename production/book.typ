@@ -5,6 +5,9 @@
   subtitle: [Modeling, light, and animation with the editor and moya],
 )
 
+#include "getting-started/chapter.typ"
+#include "getting-started/install/topic.typ"
+
 #include "modeling/chapter.typ"
 #include "modeling/primitives-and-selecting/topic.typ"
 #include "modeling/move-rotate-scale/topic.typ"

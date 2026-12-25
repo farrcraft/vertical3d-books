@@ -4,7 +4,10 @@ For artists using the editor and moya. The working title is *Making Pictures wit
 
 Each line under a chapter is one topic, and so one spread. Only what is marked **drafted** exists.
 
-1. **Getting started**: install; a tour of the window; a first render
+1. **Getting started** (opening drafted)
+   - Install: **drafted**
+   - A tour of the window
+   - A first render
 2. **Modeling** (opening drafted)
    - Primitives and selecting: **drafted**
    - Move, rotate and scale: **drafted**
