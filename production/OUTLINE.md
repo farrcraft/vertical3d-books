@@ -9,7 +9,7 @@ Each line under a chapter is one topic, and so one spread. Only what is marked *
    - Primitives and selecting: **drafted**
    - Move, rotate and scale: **drafted**
    - Extrude and inset: **drafted**
-   - Split and merge
+   - Split and merge: **drafted**
    - Smooth, sharp and creased
 3. **The scene**: names, groups and shared shapes; curves; the four views
 4. **Materials**: giving a mesh a material; a material for some of its faces; images and texture sets;
