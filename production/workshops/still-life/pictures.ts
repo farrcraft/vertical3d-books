@@ -1,10 +1,10 @@
 import type { Capture, Picture, Render, View } from '../../../scripts/lib/picture.ts';
 
-type Offset = readonly [number, number, number];
+export type Offset = readonly [number, number, number];
 
-const lines = (...all: string[]): string => all.join('\n');
+export const lines = (...all: string[]): string => all.join('\n');
 const move = (part: string, offset: Offset): string => `transform.poly.move({ parts: ['${part}'], offset: [${offset.join(', ')}] });`;
-const place = (item: string, translation: Offset, rotation: Offset, scale: Offset): string =>
+export const place = (item: string, translation: Offset, rotation: Offset, scale: Offset): string =>
     `transform.place({ items: ['${item}'], translation: [${translation.join(', ')}], rotation: [${rotation.join(', ')}], scale: [${scale.join(', ')}] });`;
 const make = (kind: 'cube' | 'plane' | 'cylinder', name: string): string => `create.poly.${kind}();\nedit.rename({ name: '${name}' });`;
 const extrude = (face: string): string => `transform.poly.extrude_face({ parts: ['${face}'] });`;
@@ -86,10 +86,10 @@ edit.set({ items: ['Distant Light.001'], path: 'emission.green', value: 0.65 });
 /** Made after the light, so that it is the one selected and the render view looks through it. */
 const CAMERA = 'create.perspective.camera({ translation: [1.2, 2.1, 5.6], rotation: [12, -169, 0], fov: 30 });';
 
-const BOTTLE = lines(BOTTLE_BLOCK, SHOULDER, NECK, LIP);
-const TUMBLER = lines(TUMBLER_BLOCK, TAPER, STRAW);
+export const BOTTLE = lines(BOTTLE_BLOCK, SHOULDER, NECK, LIP);
+export const TUMBLER = lines(TUMBLER_BLOCK, TAPER, STRAW);
 const BOARD = lines(BOARD_BLOCK, NARROW, HANDLE);
-const CHEESE = lines(CHEESE_BLOCK, WEDGE, CUT, INSET, SIZED, HOLES);
+export const CHEESE = lines(CHEESE_BLOCK, WEDGE, CUT, INSET, SIZED, HOLES);
 const TURNED = lines(TURN_BOTTLE, TURN_BOARD, TURN_CHEESE);
 const THINGS = lines(BOTTLE, TUMBLER, BOARD, CHEESE, TURNED);
 const SET = lines(THINGS, TABLE, WALL);

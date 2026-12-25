@@ -11,10 +11,8 @@ Delete an item when it is done. When a decision is made, record it where it appl
 
 | Decision | Holds up | Suggestion |
 |---|---|---|
-| What goes in the first release? | Milestone 3 | Getting started, Modeling, and the still life, published as a preview |
-| How are books versioned? | Milestone 3 | A version for each volume, tagged `production-v0.1.0`. The cover names the Vertical3D release |
 | Where does painting a color go, now that the editor has materials? | Milestone 2 | In Materials, beside giving a mesh a material. A material hides the paint on the faces that wear it |
-| Are the working titles right? | Milestone 3 | Settle them before the first PDF is public |
+| Is *Making Games with Vertical\|3D* the right title for Games? | Milestone 6 | Keep it, to match Production |
 | Is there a printed edition to buy, and from which printer? | Milestone 5 | Wait until the volume is nearly complete |
 | Which game runs through Games? | Milestone 6 | Wait for Production's first release |
 
@@ -32,13 +30,12 @@ The aim is that someone who has never opened the editor can finish a picture wit
 
 ## 3. The first release
 
+A preview of Production, `production-v0.1.0`: Getting started, Modeling, and the still life.
+
 **The book needs**
 
-- [ ] A cover, a copyright and license page, and a table of contents. The volume now goes from a plain
-      title page straight to chapter 1.
 - [ ] Alt text on every picture and icon. Typst's `--pdf-standard ua-1` build fails without it. Once it
       passes, make it the screen build's standard so that a missing one stops the build.
-- [ ] A line saying where to report a mistake, and an issue template to receive it.
 
 **The process needs**
 

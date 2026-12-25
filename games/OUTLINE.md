@@ -1,7 +1,7 @@
 # Games: outline
 
 For developers writing a game with the api libraries. The working title is *Making Games with
-Vertical3D*. Nothing is written yet.
+Vertical|3D*. Nothing is written yet.
 
 One small game runs through the volume, built chapter by chapter. The game is not chosen. These are the
 places to start from in vertical3d:

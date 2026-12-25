@@ -8,6 +8,11 @@
 - **A workshop takes as many spreads as its project needs.** It also starts on a left-hand page, and its
   number of pages is even. The first page shows the finished picture, and every major step has a picture
   of its own.
+- **A volume opens with three pages**: the cover, a copyright page, and the contents. The print build has a
+  plain title page where the cover goes, because a printer takes the cover as a separate file, so a page
+  has the same number in both builds.
+- **The name is Vertical|3D on a cover, in a volume's title, and in the editor's own labels.** Everywhere
+  else it is Vertical3D, as in vertical3d's manual. `brand` in `shared/design/book.typ` holds the first form.
 - **A chapter opens on a spread too**: a full-page picture on the left, its title on the right.
 - **A colored band** down the outer edge of a left-hand page names the topic or workshop and its chapter.
   Each chapter has one accent color, in its `accent.typ`.
@@ -25,6 +30,7 @@ built-in way to wrap text around one.
 
 | Part | Use |
 |---|---|
+| `volume` | The whole book: its title, its version, the cover picture, and a note for the copyright page |
 | `topic` | The spread: title, introduction, an optional aside, then the left and right pages |
 | `workshop` | The same for a workshop, with each of its pages as an argument of its own |
 | `step` | One step of a project: a picture, a title, and what to do. Steps are numbered from the first page of a topic or workshop to its last |
@@ -38,8 +44,15 @@ built-in way to wrap text around one.
 The build stops at a page that runs over onto the next one, and names it. It also stops if a workshop has
 an odd number of pages.
 
+The build fills in the contents page from the chapters, topics, and workshops in `book.typ`.
+
 To add a topic or a workshop, make a directory in its chapter with `topic.typ` and `pictures.ts`, and include it
 from the volume's `book.typ`.
+
+## Versions
+
+Each volume has a version of its own, set in its `book.typ` and tagged with the volume's name, such as
+`production-v0.1.0`. The cover names the Vertical3D release the volume describes.
 
 ## The pictures
 
