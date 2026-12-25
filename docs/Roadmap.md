@@ -28,8 +28,7 @@ The aim is that someone who has never opened the editor can finish a picture wit
 
 - [x] Finish **Modeling**.
 - [x] Finish **Getting started**.
-- [ ] Write the **still life** workshop in six pages, with a picture at each major step. Use only what the
-      first two chapters teach.
+- [x] Write the **still life** workshop.
 
 ## 3. The first release
 
