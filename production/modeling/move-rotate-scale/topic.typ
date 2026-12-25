@@ -40,26 +40,26 @@
     column-gutter: 0.2in,
     tool(
       "Move", "move", "W",
-      image("images/move.png"),
+      image("images/move.png", alt: "The robot's right-hand arm outlined in amber, with a red, a green, and a blue arrow meeting at a small box in its middle."),
       (((0.645, 0.545), (0.72, 0.62), [along X]), ((0.51, 0.385), (0.66, 0.29), [along Y]), ((0.505, 0.545), (0.66, 0.80), [center])),
       ([Using the arrows.], [Drag one to slide the arm along that axis. The small box in the middle moves it freely in the plane of the screen.]),
-      image("images/moved.png"),
+      image("images/moved.png", alt: "The robot with that arm standing clear of its body."),
       [Moved along X.], [The arm keeps its angle and size.],
     ),
     tool(
       "Rotate", "rotate", "E",
-      image("images/rotate.png"),
+      image("images/rotate.png", alt: "The arm with a red, a green, and a blue ring around its middle."),
       (((0.645, 0.54), (0.72, 0.66), [about Y]), ((0.605, 0.42), (0.68, 0.29), [about Z])),
       ([Using the rings.], [Each ring turns the arm about one axis, and the middle box tumbles it freely. You can't grab a ring you see edge on.]),
-      image("images/rotated.png"),
+      image("images/rotated.png", alt: "The robot with that arm pointing out to the side and slightly down."),
       [Turned about Z.], [It pivots on its own center, so the upper end swings into the body.],
     ),
     tool(
       "Scale", "scale", "R",
-      image("images/scale.png"),
+      image("images/scale.png", alt: "The arm with a red, a green, and a blue line from its middle, each ending in a small box. The green one runs along the arm."),
       (((0.49, 0.37), (0.66, 0.27), [its own Y]), ((0.505, 0.545), (0.66, 0.80), [all three])),
       ([Using the boxes.], [These follow the item's own axes, so the green one runs along the arm. Drag the middle one right or up to scale all three at once.]),
-      image("images/scaled.png"),
+      image("images/scaled.png", alt: "The robot with that arm longer, reaching from its shoulder to below its body."),
       [Scaled along its Y.], [The arm gets longer at both ends and no thicker.],
     ),
   ) + v(1fr) + panel([Good to know], accent: accent, grid(
@@ -83,15 +83,15 @@
     columns: (1fr, 1fr, 1fr),
     column-gutter: 0.2in,
     {
-      annotated(image("images/center.png"), (((0.505, 0.545), (0.62, 0.30), [shared center]),))
+      annotated(image("images/center.png", alt: "The robot's head and antenna outlined in amber, with one set of rings centered on the antenna's rod."), (((0.505, 0.545), (0.62, 0.30), [shared center]),))
       caption([Shared rings.], [The head, the antenna, and its tip are all selected.])
     },
     {
-      image("images/head-alone.png")
+      image("images/head-alone.png", alt: "The head tilted to one side, while the antenna stays upright.")
       caption([#wrong The head alone.], [Rotate only the head, and the antenna stays upright.])
     },
     {
-      image("images/head-together.png")
+      image("images/head-together.png", alt: "The head and antenna tilted together, with the antenna still square to the top of the head.")
       caption([#right-way All three together.], [Hold #key("Left Shift") and click each part before you rotate.])
     },
   )
@@ -110,11 +110,11 @@
       robot longer hands.
     ],
     {
-      image("images/mask-object.png")
+      image("images/mask-object.png", alt: "The whole arm clear of the body, with the Move handles in its middle.")
       caption([Object.], [The whole arm moves away from the body.])
     },
     {
-      image("images/mask-face.png")
+      image("images/mask-face.png", alt: "The arm in its place with a longer hand, and the Move handles on the end of the hand.")
       caption([Face.], [Only the end of the hand moves.])
     },
   )
@@ -132,6 +132,6 @@
       + Press #key("W"). Drag the green arrow to lift the arm to the shoulder.
       + If it looks wrong, #key("Ctrl") #key("Z") undoes the last drag.
     ],
-    image("images/wave.png"),
+    image("images/wave.png", alt: "The robot waving, with one arm raised up and out from its shoulder."),
   )
 ]

@@ -34,25 +34,36 @@
   text(font: sans, size: 13pt, fill: fill, subtitle)
 }
 
+/// A picture over the whole page and its bleed, given the page's left and top margins. It goes in the page's
+/// body because a PDF marks a page's background as decoration, and a screen reader would skip its alt text.
+#let full-page(picture, left: 0in, top: 0in) = place(
+  std.top + std.left,
+  dx: -left - bleed,
+  dy: -top - bleed,
+  block(width: 8in + 2 * bleed, height: 10in + 2 * bleed, picture),
+)
+
 /// The back of the title page: the edition, the license, and where to report a mistake.
 #let colophon(title, version, about) = page(footer: none, margin: (inside: 0.9in, outside: 1.6in, y: 0.9in), {
   set text(font: sans, size: 9pt)
   set par(leading: 0.6em, spacing: 1em)
-  show heading.where(level: 3): it => block(above: 1.8em, below: 0.7em, text(size: 10pt, weight: "bold", it.body))
+  set heading(outlined: false)
+  show heading.where(level: 1): it => block(below: 5.4pt, text(size: 10pt, weight: "bold", it.body))
+  show heading.where(level: 2): it => block(above: 16.2pt, below: 6.3pt, text(size: 10pt, weight: "bold", it.body))
   v(1fr)
   [
-    #text(size: 10pt, weight: "bold", title) \
+    #heading(level: 1, title)
     Version #version, for Vertical3D #release
 
     #about
 
-    === Found a mistake?
+    == Found a mistake?
 
     Report it at #address(repository + "/issues"). Give the version above and the page number. If the
     program doesn't do what the book says, include the version of Vertical3D you have, because a later
     release may behave differently.
 
-    === License
+    == License
 
     Copyright © 2026 Joshua Farr
 
@@ -64,7 +75,7 @@
     The robot, the editor's icons, and the scripts that make the pictures are under the MIT license. They
     are at #address(repository), along with the source of the book.
 
-    === How it was made
+    == How it was made
 
     The pictures were made with Vertical3D's editor and its renderer, moya. The pages were laid out with Typst
     and set in Source Serif 4 and Source Sans 3.
@@ -131,7 +142,8 @@
       #text(font: sans, size: 9pt, fill: quiet, made-for)
     ]
   } else {
-    page(footer: none, margin: (x: 0.75in, top: 0.75in, bottom: 0.6in), background: cover)[
+    page(footer: none, margin: (x: 0.75in, top: 0.75in, bottom: 0.6in))[
+      #full-page(cover, left: 0.75in, top: 0.75in)
       #titles(title, subtitle, fill: ink)
       #v(1fr)
       #text(font: sans, size: 10pt, weight: "semibold", made-for)
@@ -145,7 +157,7 @@
 /// A chapter: a full-page picture on the left, facing its title page on the right.
 #let chapter(number: none, title: none, accent: ink, picture: none, body) = {
   pagebreak(weak: true, to: "even")
-  page(footer: none, margin: 0in, background: picture)[]
+  page(footer: none, margin: 0in, full-page(picture))
   page(footer: none, margin: (inside: 0.9in, outside: 1.4in, y: 0.9in))[
     #metadata((chapter: title, title: none, accent: accent)) <contents-entry>
     #v(2.4in)
@@ -290,13 +302,13 @@
 /// Any other label the editor shows, spelled as the editor spells it.
 #let ui(label) = text(font: sans, weight: "semibold", size: 0.96em, label)
 
-/// One of the editor's icons, as the tool shelf shows it.
+/// One of the editor's icons, as the tool shelf shows it. It has no alt text, so put the tool's name beside it.
 #let icon(name, size: 0.24in, fill: screen) = box(
   fill: fill,
   radius: 2.5pt,
   inset: size * 0.2,
   baseline: 25%,
-  image("/shared/icons/" + name + ".svg", height: size * 0.6),
+  pdf.artifact(image("/shared/icons/" + name + ".svg", height: size * 0.6)),
 )
 
 #let verdict(color, mark) = {
