@@ -27,7 +27,7 @@ Done. The `check` workflow runs on every pull request, and `main` requires it.
 
 The aim is that someone who has never opened the editor can finish a picture with this book alone.
 
-- [ ] Finish **Modeling**: smooth, sharp, and creased.
+- [x] Finish **Modeling**.
 - [ ] Write **Getting started**: install, a tour of the window, a first render.
 - [ ] Design the workshop layout, then write the **still life** workshop, with a picture at each major
       step.
