@@ -156,8 +156,15 @@ function relight(exported: string, picture: Render): string {
     if (!NO_MATERIAL.test(world)) {
         throw new Error(`the export for ${picture.image} has no line to put the book's surface in place of`);
     }
-    const objects = world.replace(/^LightSource .*$/gm, '').replace(NO_MATERIAL, SURFACE);
     const set = picture.set ?? 'cut-out';
+    if (set === 'exported') {
+        const samples = picture.samples ?? 16;
+        return exported
+            .replace(/^Format .*$/m, `Format ${picture.size[0]} ${picture.size[1]} 1`)
+            .replace(/^PixelSamples .*$/m, `PixelSamples ${samples} ${samples}`)
+            .replace(/^ScreenWindow .*\n/m, '');
+    }
+    const objects = world.replace(/^LightSource .*$/gm, '').replace(NO_MATERIAL, SURFACE);
     return [
         'version 3.03',
         `Format ${picture.size[0]} ${picture.size[1]} 1`,
@@ -197,7 +204,7 @@ interface Made {
 }
 
 /** An export with the lines relight() changes, so that a digest covers the book's lights and sampling. */
-const SAMPLE = 'Transform [1]\nWorldBegin\nLightSource "sample"\nAttribute "moya" "uniform string materials" [ "" ]\n';
+const SAMPLE = 'Format 1\nPixelSamples 1\nTransform [1]\nWorldBegin\nLightSource "sample"\nAttribute "moya" "uniform string materials" [ "" ]\n';
 
 function sha256(data: string | Uint8Array): string {
     return createHash('sha256').update(data).digest('hex');

@@ -8,6 +8,7 @@
 #include "getting-started/chapter.typ"
 #include "getting-started/install/topic.typ"
 #include "getting-started/a-tour-of-the-window/topic.typ"
+#include "getting-started/a-first-render/topic.typ"
 
 #include "modeling/chapter.typ"
 #include "modeling/primitives-and-selecting/topic.typ"
