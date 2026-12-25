@@ -1,0 +1,22 @@
+{
+  "animation.png": {
+    "from": "41234ddf8c08b8480b8afe379be540cad967e1d45de4e86fea8287f7c4a47734",
+    "image": "3f3c8e1b28c579c17d722a6cf4bfd2eb00b813f18d47e215de6720f5fb0aa06c"
+  },
+  "header.png": {
+    "from": "56820b941c99144342b0c9496c5ccc176d6cf86c805c637ffdaa9d8f11b49564",
+    "image": "9adcf8eb02e86f8a6ac1302a0f0166cba1c87cb38df2687f0448c0dd090e0a60"
+  },
+  "rendering.png": {
+    "from": "39da1c17edafec938d59ad32055556daa3693fd6f3bb447320c4f0eb7b0655b1",
+    "image": "ecb42008fba519c8603bcfb78fabf033bf70cfeaf1bed9418a39de7eae18b0b3"
+  },
+  "shading.png": {
+    "from": "abbdcfe30fc78c41a988ba5d4e358bab9d0dadc3c0948675ff691d1949a7a801",
+    "image": "08d3c6a9f02eea5658f8a6d09c193f1c17c63d43cba31aae0885afc8f2210228"
+  },
+  "window.png": {
+    "from": "3b88a513b1a8a61dd6e4b4bc0cdf1335cd821e047a7bab0d12ab441028b27cf2",
+    "image": "b32c610d2e6ca8852927129640856adecb32e2cef4247dfc96b528d16a425e4b"
+  }
+}
