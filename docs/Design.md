@@ -41,7 +41,9 @@ A topic's `pictures.ts` lists what to make. There are two kinds.
   sets `layout: 'shipped'` for the whole window as a new user sees it.
 - **A render** builds the scene in the editor, exports it as RIB, and renders it with moya under the
   book's lights. It is cut out on white unless it names a set of its own. Anything without a material
-  gets the book's slightly glossy surface. No picture has used one of the editor's materials yet.
+  gets the book's slightly glossy surface. With `set: 'exported'` it keeps the scene's own lights and
+  surfaces instead, for a picture that has to match what the reader's own render will show. No picture
+  has used one of the editor's materials yet.
 
 Aim for 300 pixels an inch: 600 pixels for a third of the page's width. A full-page picture is made at
 150 for now, because moya takes minutes on it.

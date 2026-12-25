@@ -31,8 +31,13 @@ export interface Capture extends Base {
 export interface Render extends Base {
     kind: 'render';
     size: [number, number];
-    /** Objects cut out on white, or RIB of a set for the model to stand in. Default 'cut-out'. */
-    set?: 'cut-out' | { rib: string };
+    /**
+     * Objects cut out on white, RIB of a set for the model to stand in, or 'exported' for the scene as the editor
+     * exports it, with its own lights and surfaces. Default 'cut-out'.
+     */
+    set?: 'cut-out' | 'exported' | { rib: string };
+    /** The Samples of the editor's render settings, for an 'exported' set. Default 16. */
+    samples?: number;
 }
 
 export type Picture = Capture | Render;

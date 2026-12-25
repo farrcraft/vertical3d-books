@@ -7,7 +7,7 @@ Each line under a chapter is one topic, and so one spread. Only what is marked *
 1. **Getting started** (opening drafted)
    - Install: **drafted**
    - A tour of the window: **drafted**
-   - A first render
+   - A first render: **drafted**
 2. **Modeling** (opening drafted)
    - Primitives and selecting: **drafted**
    - Move, rotate and scale: **drafted**
