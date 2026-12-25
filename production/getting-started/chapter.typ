@@ -1,0 +1,14 @@
+#import "/shared/design/book.typ": *
+#import "accent.typ": accent
+
+#chapter(
+  number: 1,
+  title: [Getting started],
+  accent: accent,
+  picture: image("images/opener.png", width: 100%, height: 100%, fit: "cover"),
+)[
+  Vertical3D has an editor, where you build a scene, and a renderer called moya, which turns the scene
+  into a finished picture. The picture on the facing page was made with the two of them.
+
+  This chapter gets both onto your computer and opens the robot that appears throughout the book.
+]

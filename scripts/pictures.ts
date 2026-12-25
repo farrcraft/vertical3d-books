@@ -114,9 +114,14 @@ function capture(picture: Capture, image: string): void {
     const data = path.join(STAGE, 'data', 'vertical3d');
     const [width, height] = picture.window;
     writeJson(path.join(data, 'window.json'), { window: { width, height, icon: 'icon.svg' } });
-    writeJson(path.join(data, 'layout.json'), {
-        workspaces: [{ name: 'Perspective', root: { editors: [{ kind: 'viewport', camera: 'Perspective' }] } }],
-    });
+    const layout = path.join(data, 'layout.json');
+    if (picture.layout === 'shipped') {
+        copyFileSync(path.join(VERTICAL3D, 'data', 'vertical3d', 'layout.json'), layout);
+    } else {
+        writeJson(layout, {
+            workspaces: [{ name: 'Perspective', root: { editors: [{ kind: 'viewport', camera: 'Perspective' }] } }],
+        });
+    }
     const shipped = JSON.parse(readFileSync(path.join(VERTICAL3D, 'data', 'vertical3d', 'cameras.json'), 'utf8')) as {
         cameras: Record<string, unknown>[];
     };
@@ -200,7 +205,7 @@ function sha256(data: string | Uint8Array): string {
 
 /** Changes when the release, the model, the picture's entry, or the book's own lighting does. */
 function madeFrom(picture: Picture): string {
-    const settings = picture.kind === 'capture' ? [picture.window, picture.crop, picture.view, SETTLED] : relight(SAMPLE, picture);
+    const settings = picture.kind === 'capture' ? [picture.window, picture.crop, picture.view, SETTLED, ...(picture.layout === undefined ? [] : [picture.layout])] : relight(SAMPLE, picture);
     return sha256(JSON.stringify([PINNED.vertical3d.version, picture.kind, sceneScript(picture), settings]));
 }
 

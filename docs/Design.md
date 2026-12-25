@@ -37,7 +37,8 @@ from the volume's `book.typ`.
 A topic's `pictures.ts` lists what to make. There are two kinds.
 
 - **A capture** is the editor's own window, cropped. Use a window about 900 pixels wide: the handles are
-  a fixed size in pixels, so a larger window makes them small on the page.
+  a fixed size in pixels, so a larger window makes them small on the page. It shows one view, unless it
+  sets `layout: 'shipped'` for the whole window as a new user sees it.
 - **A render** builds the scene in the editor, exports it as RIB, and renders it with moya under the
   book's lights. It is cut out on white unless it names a set of its own. Anything without a material
   gets the book's slightly glossy surface. No picture has used one of the editor's materials yet.
