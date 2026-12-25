@@ -12,7 +12,7 @@ the layout. Read [docs/Design.md](docs/Design.md) before writing or changing a t
   `pictures.ts` and make it again, which also updates the `pictures.json` beside it. Commit both.
 - **Look at the page.** After a change, run `node scripts/build.ts --png` and view the pages in
   `out/pages/`. A build that succeeds can still have a clipped label or a gap.
-- **A topic is exactly two pages.** The build stops if it is not.
+- **A topic is exactly two pages, and a workshop an even number.** The build stops if one is not.
 - **Use the `editorial` skill** (`.claude/skills/editorial/SKILL.md`) before writing or revising any
   prose in this repository, and again as a final pass over what you wrote. The books should read as if
   a person who uses the program wrote them.

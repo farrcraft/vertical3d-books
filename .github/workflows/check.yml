@@ -1,6 +1,6 @@
 name: check
 # Checks the writing and the scripts, and lays out Production for the screen and for print. The build
-# stops if a topic is not exactly two pages. Both PDFs are kept with the run, so that a reviewer can
+# stops if a page runs over onto the next. Both PDFs are kept with the run, so that a reviewer can
 # look at the pages.
 #
 # The pictures are committed and are not made here, because a capture opens the editor's window.
