@@ -16,8 +16,95 @@
 /// The Vertical3D release the books describe.
 #let release = json("/shared/tools.json").vertical3d.version
 
-/// The whole volume.
-#let volume(title: none, subtitle: none, body) = {
+/// The name as the editor's window and menus show it, for a title or a cover. Running text says Vertical3D.
+#let brand = "Vertical|3D"
+
+#let repository = "https://github.com/farrcraft/vertical3d-books"
+#let manual = "https://farrcraft.github.io/vertical3d/"
+/// A link that shows its address, without the part a reader doesn't need to type.
+#let address(url) = link(url, url.trim("https://", at: start).trim("/", at: end))
+
+#let titles(title, subtitle, fill: quiet) = {
+  // the brand never breaks at its bar, and takes "with" onto its line
+  show "with " + brand: box
+  block(below: 0.34in, {
+    set par(leading: 0.5em)
+    text(font: display, size: 40pt, weight: "light", title)
+  })
+  text(font: sans, size: 13pt, fill: fill, subtitle)
+}
+
+/// The back of the title page: the edition, the license, and where to report a mistake.
+#let colophon(title, version, about) = page(footer: none, margin: (inside: 0.9in, outside: 1.6in, y: 0.9in), {
+  set text(font: sans, size: 9pt)
+  set par(leading: 0.6em, spacing: 1em)
+  show heading.where(level: 3): it => block(above: 1.8em, below: 0.7em, text(size: 10pt, weight: "bold", it.body))
+  v(1fr)
+  [
+    #text(size: 10pt, weight: "bold", title) \
+    Version #version, for Vertical3D #release
+
+    #about
+
+    === Found a mistake?
+
+    Report it at #address(repository + "/issues"). Give the version above and the page number. If the
+    program doesn't do what the book says, include the version of Vertical3D you have, because a later
+    release may behave differently.
+
+    === License
+
+    Copyright © 2026 Joshua Farr
+
+    The text and pictures are licensed under the Creative Commons Attribution-ShareAlike 4.0
+    International license, at #address("https://creativecommons.org/licenses/by-sa/4.0/"). You may copy,
+    change, and sell them if you give credit, link to the license, say what you changed, and share your
+    version under the same license.
+
+    The robot, the editor's icons, and the scripts that make the pictures are under the MIT license. They
+    are at #address(repository), along with the source of the book.
+
+    === How it was made
+
+    The pictures were made with Vertical3D's editor and its renderer, moya. The pages were laid out with Typst
+    and set in Source Serif 4 and Source Sans 3.
+  ]
+})
+
+/// The table of contents, built from the marks that chapter() and spreads() leave. A topic whose chapter
+/// has no opening pages yet starts a group of its own.
+#let contents() = page(margin: (inside: 0.9in, outside: 1.4in, top: 0.9in, bottom: 0.7in))[
+  #heading(level: 1, outlined: false, text(font: display, size: 38pt, weight: "light")[Contents])
+  #v(0.2in)
+  #context {
+    let row(at, size, fill, weight, body) = link(at, grid(
+      columns: (0.5in, 1fr),
+      text(font: sans, size: size, weight: "bold", fill: fill, str(counter(page).at(at).first())),
+      text(font: sans, size: size, weight: weight, body),
+    ))
+    let current = none
+    for mark in query(<contents-entry>) {
+      let entry = mark.value
+      let at = mark.location()
+      if entry.chapter != current {
+        current = entry.chapter
+        v(0.22in)
+        let name = text(fill: entry.accent, current)
+        if entry.title == none {
+          row(at, 13pt, entry.accent, "bold", name)
+        } else {
+          pad(left: 0.5in, text(font: sans, size: 13pt, weight: "bold", name))
+        }
+        v(0.02in)
+      }
+      if entry.title != none { row(at, 10.5pt, quiet, "regular", entry.title) }
+    }
+  }
+]
+
+/// The whole volume. The screen build opens on the cover. The print build has a plain title page in its
+/// place, because a printer takes the cover as a file of its own, so the page numbers are the same in both.
+#let volume(title: none, subtitle: none, version: none, edition: none, cover: none, about: none, body) = {
   set document(title: title)
   set page(
     width: 8in,
@@ -35,14 +122,23 @@
   set enum(numbering: n => text(font: sans, weight: "bold", str(n)), spacing: 0.7em)
   show heading.where(level: 3): it => block(above: 1.2em, below: 0.95em, text(font: sans, size: 12pt, weight: "bold", it.body))
 
-  page(footer: none, margin: 0.9in)[
-    #v(2.2in)
-    #text(font: display, size: 40pt, weight: "light", title)
-    #v(0.1in)
-    #text(font: sans, size: 13pt, fill: quiet, subtitle)
-    #v(1fr)
-    #text(font: sans, size: 9pt, fill: quiet)[For Vertical3D #release]
-  ]
+  let made-for = [#edition for #brand #release]
+  if print {
+    page(footer: none, margin: 0.9in)[
+      #v(2.2in)
+      #titles(title, subtitle)
+      #v(1fr)
+      #text(font: sans, size: 9pt, fill: quiet, made-for)
+    ]
+  } else {
+    page(footer: none, margin: (x: 0.75in, top: 0.75in, bottom: 0.6in), background: cover)[
+      #titles(title, subtitle, fill: ink)
+      #v(1fr)
+      #text(font: sans, size: 10pt, weight: "semibold", made-for)
+    ]
+  }
+  colophon(title, version, about)
+  contents()
   body
 }
 
@@ -51,6 +147,7 @@
   pagebreak(weak: true, to: "even")
   page(footer: none, margin: 0in, background: picture)[]
   page(footer: none, margin: (inside: 0.9in, outside: 1.4in, y: 0.9in))[
+    #metadata((chapter: title, title: none, accent: accent)) <contents-entry>
     #v(2.4in)
     #text(font: sans, size: 11pt, weight: "bold", fill: accent)[Chapter #number]
     #v(-0.05in)
@@ -92,7 +189,10 @@
   for (index, body) in pages.enumerate() {
     page(background: edge)[
       #metadata(none) <page-start>
-      #if index == 0 { heading-block }
+      #if index == 0 [
+        #metadata((chapter: chapter, title: title, accent: accent)) <contents-entry>
+        #heading-block
+      ]
       #body
       #context {
         let starts = query(selector(<page-start>).before(here()))

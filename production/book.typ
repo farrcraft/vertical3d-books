@@ -1,8 +1,22 @@
 #import "/shared/design/book.typ": *
 
 #show: volume.with(
-  title: [Making Pictures with Vertical3D],
+  title: "Making Pictures with " + brand,
   subtitle: [Modeling, light, and animation with the editor and moya],
+  version: "0.1.0",
+  edition: [Preview],
+  cover: image(
+    "images/cover.png",
+    width: 100%,
+    height: 100%,
+    fit: "cover",
+    alt: "An orange robot waves from among a teal bottle, a tumbler with an orange straw, and a wedge of yellow cheese, all as big as it is.",
+  ),
+  about: [
+    This is a preview. It has the first two chapters, Getting started and Modeling, and a workshop that uses
+    them both. The later chapters, such as materials, light, and animation, aren't written yet. Until they
+    are, the manual at #address(manual) covers those parts of the program.
+  ],
 )
 
 #include "getting-started/chapter.typ"

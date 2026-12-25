@@ -1,6 +1,6 @@
 # Production: outline
 
-For artists using the editor and moya. The working title is *Making Pictures with Vertical3D*.
+For artists using the editor and moya. The title is *Making Pictures with Vertical|3D*.
 
 Each line under a chapter is one topic, and so one spread. A workshop can take several. Only what is marked **drafted** exists.
 

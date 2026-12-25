@@ -1,0 +1,39 @@
+name: A mistake in a book
+description: Something is wrong, unclear, or no longer true
+body:
+  - type: dropdown
+    id: volume
+    attributes:
+      label: Which book?
+      options:
+        - Making Pictures with Vertical|3D
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version of the book
+      description: It's on page 2.
+      placeholder: 0.1.0
+    validations:
+      required: true
+  - type: input
+    id: page
+    attributes:
+      label: Page
+      description: The number at the foot of the page. On a page without one, use the number your PDF viewer shows.
+    validations:
+      required: true
+  - type: textarea
+    id: mistake
+    attributes:
+      label: What's wrong?
+      description: Quote the sentence or describe the picture. If the program did something else, say what it did.
+    validations:
+      required: true
+  - type: input
+    id: vertical3d
+    attributes:
+      label: Your version of Vertical3D
+      description: Only if the program doesn't match the book. Choose Help > About Vertical|3D to see it.
+      placeholder: 0.3.0
