@@ -21,7 +21,10 @@ Each line under a chapter is one topic, and so one spread. A workshop can take s
 6. **Camera**
 7. **Animation**: keys and the timeline; the graph editor
 8. **Rendering**: quality and time; batches
-9. **Workshops**: a still life; a product shot in glass; a short animation
+9. **Workshops**
+   - A still life: **drafted**, and placed after Modeling until the chapters between are written
+   - A product shot in glass
+   - A short animation
 10. **Recipes**: one-page answers, such as softening a shadow or removing fireflies
 11. **Glossary and index**
 

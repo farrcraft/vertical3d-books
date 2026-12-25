@@ -16,3 +16,5 @@
 #include "modeling/extrude-and-inset/topic.typ"
 #include "modeling/split-and-merge/topic.typ"
 #include "modeling/smooth-sharp-and-creased/topic.typ"
+
+#include "workshops/still-life/topic.typ"
