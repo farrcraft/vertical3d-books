@@ -1,28 +1,6 @@
 #import "/shared/design/book.typ": *
 #import "../accent.typ": accent
 
-/// Values to type into the properties editor, as (field, value) pairs.
-#let values(..rows) = block(width: 100%, above: 0.09in, below: 0.09in, fill: luma(94%), radius: 3pt, inset: (x: 0.09in, y: 0.08in), {
-  set text(font: sans, size: 8.4pt)
-  grid(
-    columns: (auto, 1fr),
-    column-gutter: 0.12in,
-    row-gutter: 0.075in,
-    ..rows.pos().map(((field, value)) => (text(weight: "semibold", field), align(right, value))).flatten(),
-  )
-})
-
-/// One step of building the set: its picture, a title, and what to do.
-#let step(picture, title, body) = {
-  picture
-  v(-0.03in)
-  text(font: sans, size: 11pt, weight: "bold", title)
-  set text(size: 9pt)
-  set par(leading: 0.55em, spacing: 0.7em)
-  parbreak()
-  body
-}
-
 #topic(
   chapter: [Getting started],
   title: "A first render",
@@ -36,7 +14,7 @@
     column-gutter: 0.2in,
     step(
       image("images/set.png", alt: "The robot on a wide floor, with a tall wall behind it."),
-      [1. A floor and a wall],
+      [A floor and a wall],
       [
         Open the robot and choose #menu("Create", "Poly", "Plane"). Type these into the properties editor to
         make it a floor:
@@ -48,7 +26,7 @@
     ),
     step(
       image("images/light.png", alt: "The same set with a light drawn as three parallel lines, up and to the left of the robot."),
-      [2. A light],
+      [A light],
       [
         Choose #menu("Create", "Light", "Distant"). It works like the sun, so only its direction matters, not
         where it stands.
@@ -59,7 +37,7 @@
     ),
     step(
       image("images/camera.png", alt: "The same set with a camera, drawn as an amber pyramid, facing the robot."),
-      [3. A camera],
+      [A camera],
       [
         Point at the Perspective view, then choose #menu("Create", "Camera", "Perspective"). The camera
         starts where the view is. These values give the picture above:

@@ -5,8 +5,11 @@
 - **Trim size 8 by 10 inches**, with 0.125 inches of bleed in the print build. Every page is designed
   for print and also read on screen.
 - **One topic, one spread.** A topic starts on a left-hand page and fills exactly two pages.
+- **A workshop takes as many spreads as its project needs.** It also starts on a left-hand page, and its
+  number of pages is even. The first page shows the finished picture, and every major step has a picture
+  of its own.
 - **A chapter opens on a spread too**: a full-page picture on the left, its title on the right.
-- **A colored band** down the outer edge of a topic's left-hand page names the topic and the chapter.
+- **A colored band** down the outer edge of a left-hand page names the topic or workshop and its chapter.
   Each chapter has one accent color, in its `accent.typ`.
 - **Pictures carry the explanation.** Show the tool and its result, the wrong way beside the right
   way, or one object under each setting, in place of a paragraph.
@@ -23,13 +26,19 @@ built-in way to wrap text around one.
 | Part | Use |
 |---|---|
 | `topic` | The spread: title, introduction, an optional aside, then the left and right pages |
+| `workshop` | The same for a workshop, with each of its pages as an argument of its own |
+| `step` | One step of a project: a picture, a title, and what to do. Steps are numbered from the first page of a topic or workshop to its last |
+| `values` | Fields of the properties editor and what to type into them |
 | `annotated` | A picture with leader lines, placed by fractions of its width and height |
 | `caption` | A bold label and one to three sentences |
 | `panel` | A tinted box, for tips and for something to try |
 | `key`, `menu`, `ui`, `icon` | A key, a menu path, any other label in the editor, a tool's icon |
 | `wrong`, `right-way` | Marks for a pair of pictures |
 
-To add a topic, make a directory in its chapter with `topic.typ` and `pictures.ts`, and include it
+The build stops at a page that runs over onto the next one, and names it. It also stops if a workshop has
+an odd number of pages.
+
+To add a topic or a workshop, make a directory in its chapter with `topic.typ` and `pictures.ts`, and include it
 from the volume's `book.typ`.
 
 ## The pictures

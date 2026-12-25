@@ -2,7 +2,7 @@
 
 For artists using the editor and moya. The working title is *Making Pictures with Vertical3D*.
 
-Each line under a chapter is one topic, and so one spread. Only what is marked **drafted** exists.
+Each line under a chapter is one topic, and so one spread. A workshop can take several. Only what is marked **drafted** exists.
 
 1. **Getting started** (opening drafted)
    - Install: **drafted**

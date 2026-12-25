@@ -61,9 +61,10 @@
   ]
 }
 
-/// A topic: one spread, with the band that names it down the outer edge of its left-hand page.
-/// The build stops if a topic does not fill exactly two pages.
-#let topic(chapter: none, title: none, accent: ink, intro: none, aside: none, left-page, right-page) = {
+/// The pages of a topic or a workshop: the title and introduction on the first, a left-hand page, and
+/// the band that names it down the outer edge of every left-hand page. The build stops at a page whose
+/// content runs over onto another.
+#let spreads(kind, chapter: none, title: none, accent: ink, intro: none, aside: none, pages) = {
   let edge = context if calc.even(here().page()) {
     place(top + left, rect(width: band + bleed, height: 100%, fill: accent, stroke: none))
     place(top + left, dx: bleed, dy: bleed + 0.6in, box(width: band, align(center, rotate(-90deg, reflow: true, {
@@ -71,9 +72,8 @@
       [#title #h(0.9em) #text(weight: "bold", upper(chapter))]
     }))))
   }
-  pagebreak(weak: true, to: "even")
-  page(background: edge)[
-    #metadata(title) <topic-start>
+  let heading-block = [
+    #counter("step").update(0)
     #heading(level: 2, text(font: display, size: 29pt, weight: "semibold", title))
     #v(0.12in)
     #grid(
@@ -87,19 +87,69 @@
       aside,
     )
     #v(0.08in)
-    #left-page
   ]
-  page(background: edge)[
-    #right-page
-    #context {
-      let starts = query(selector(<topic-start>).before(here()))
-      if starts.len() > 0 {
-        let pages = here().page() - starts.last().location().page() + 1
-        assert(pages == 2, message: "the topic '" + title + "' takes " + str(pages) + " pages, not 2")
+  pagebreak(weak: true, to: "even")
+  for (index, body) in pages.enumerate() {
+    page(background: edge)[
+      #metadata(none) <page-start>
+      #if index == 0 { heading-block }
+      #body
+      #context {
+        let starts = query(selector(<page-start>).before(here()))
+        if starts.len() > 0 {
+          let start = starts.last().location().page()
+          assert(here().page() == start, message: "page " + str(index + 1) + " of the " + kind + " '" + title + "' runs over onto the next page")
+        }
       }
-    }
-  ]
+    ]
+  }
 }
+
+/// A topic: one spread.
+#let topic(chapter: none, title: none, accent: ink, intro: none, aside: none, left-page, right-page) = spreads(
+  "topic",
+  chapter: chapter,
+  title: title,
+  accent: accent,
+  intro: intro,
+  aside: aside,
+  (left-page, right-page),
+)
+
+/// A workshop: a project carried through as many spreads as it needs. Each page is an argument of its
+/// own, and the build stops if they are an odd number.
+#let workshop(chapter: none, title: none, accent: ink, intro: none, aside: none, ..pages) = {
+  let pages = pages.pos()
+  assert(
+    pages.len() > 0 and calc.even(pages.len()),
+    message: "the workshop '" + title + "' has " + str(pages.len()) + " pages, and needs an even number",
+  )
+  spreads("workshop", chapter: chapter, title: title, accent: accent, intro: intro, aside: aside, pages)
+}
+
+/// One step of a project: its picture, a title, and what to do. The steps of a topic or a workshop are
+/// numbered in order, from its first page to its last.
+#let step(picture, title, body) = {
+  picture
+  v(-0.03in)
+  counter("step").step()
+  text(font: sans, size: 11pt, weight: "bold")[#context counter("step").display("1")#h(0.5em)#title]
+  set text(size: 9pt)
+  set par(leading: 0.55em, spacing: 0.7em)
+  parbreak()
+  body
+}
+
+/// Values to type into the properties editor, as (field, value) pairs.
+#let values(..rows) = block(width: 100%, above: 0.09in, below: 0.09in, fill: luma(94%), radius: 3pt, inset: (x: 0.09in, y: 0.08in), {
+  set text(font: sans, size: 8.4pt)
+  grid(
+    columns: (auto, 1fr),
+    column-gutter: 0.12in,
+    row-gutter: 0.075in,
+    ..rows.pos().map(((field, value)) => (text(weight: "semibold", field), align(right, value))).flatten(),
+  )
+})
 
 /// A caption: a bold label, then one to three sentences.
 #let caption(label, body) = block(above: 0.5em, {

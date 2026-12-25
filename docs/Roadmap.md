@@ -11,7 +11,6 @@ Delete an item when it is done. When a decision is made, record it where it appl
 
 | Decision | Holds up | Suggestion |
 |---|---|---|
-| How is a topic longer than one spread laid out? | Workshops | Let a workshop run to any even number of pages, and keep the two-page rule for topics |
 | What goes in the first release? | Milestone 3 | Getting started, Modeling, and the still life, published as a preview |
 | How are books versioned? | Milestone 3 | A version for each volume, tagged `production-v0.1.0`. The cover names the Vertical3D release |
 | Where does painting a color go, now that the editor has materials? | Milestone 2 | In Materials, beside giving a mesh a material. A material hides the paint on the faces that wear it |
@@ -29,8 +28,8 @@ The aim is that someone who has never opened the editor can finish a picture wit
 
 - [x] Finish **Modeling**.
 - [x] Finish **Getting started**.
-- [ ] Design the workshop layout, then write the **still life** workshop, with a picture at each major
-      step.
+- [ ] Write the **still life** workshop in six pages, with a picture at each major step. Use only what the
+      first two chapters teach.
 
 ## 3. The first release
 
