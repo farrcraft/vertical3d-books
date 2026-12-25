@@ -1,0 +1,54 @@
+{
+  "barrel.png": {
+    "from": "4000c26c050f97df593b969a56a569118e7b0bff63edbca7c39858c1f41fc866",
+    "image": "d1e43faf25eb9d2e40ed0ca1ed98dcf2ad139ee8aa7db8add61fcb28dab4721d"
+  },
+  "creased.png": {
+    "from": "42d1333a42be826a83990852aa1a760d4b5e9147cdb7c1ea894fa2612dfa2e00",
+    "image": "7384c20e643084282cadb46625f2c0965d9ba963637035096d98d73e4868fe39"
+  },
+  "cube-render.png": {
+    "from": "c0f76e44d88f74a9f95b8e3afa515cc0ae7e1750a86d0a2f749ecab502658981",
+    "image": "b8f8c711c4a04580ee5b1366746aec374c9ad5850bb057b411e2bd67c63f32f3"
+  },
+  "cube-view.png": {
+    "from": "3606f9a5664b668ad5f58928395dd3d7021da04dd660093e540dbec6bf4bcac8",
+    "image": "e42f1dfc6e7df61c13404fbcc366db4fd24cfffb64596b79e5675b3f9baa4b37"
+  },
+  "drum-smooth.png": {
+    "from": "ae3f68d96b0dd37733f1ac3b36800b888ceec8c29f416308c0065b0dd5a886be",
+    "image": "d25391c8881a59e82bccf3d43fe04a50746f20d218fff78cd0c1bac921a58644"
+  },
+  "drum-wall.png": {
+    "from": "d6e6e8a76eabde234819c964f235ffc393fc7a1f20f7dd2100a12246a977be07",
+    "image": "bf17948259f9368d13b6a79dfe42ee0b37b46d325a88fa74786ac6e17576e7ed"
+  },
+  "eight-sides.png": {
+    "from": "6756161cc10f3134c49719084bc1fa187717d5e74e2721fb98ba804618d7ce22",
+    "image": "099071f391ee1188e9e1179a6c19ce4f6ba1bbe707490d7fb272228f16fca1d7"
+  },
+  "flat.png": {
+    "from": "ab0e6ac6a6d255844296355cfccf11bb3a0c56fef635cda04499b6a36f3d7be6",
+    "image": "9bbd97b79b01f3dda336d015df35537d555f50c5051009906a6ca7c657194a0e"
+  },
+  "lampshade.png": {
+    "from": "7e62eb21d7af76950c9820327e0320f2bc4c1bf467f7d04882ca75ece24008e6",
+    "image": "a7f9c32241b0dfa4100f81aa0b715927b105046afd3dfcd544500c2348095ece"
+  },
+  "marked.png": {
+    "from": "40c0dda9fbeea2a291c8ee93d22f0b2addbd6440d978f2b00515e22acdb5e451",
+    "image": "4c4c34a7781fb1a62a3c0117d2083378d053e8a6c7b53be96bd0919acbdb93f1"
+  },
+  "one-face.png": {
+    "from": "258d2bf587d41e1c8df9968f73bb89e361996e08469eb3b153ad065c5f54beae",
+    "image": "9bbd97b79b01f3dda336d015df35537d555f50c5051009906a6ca7c657194a0e"
+  },
+  "sixteen-sides.png": {
+    "from": "acd7120f591b3c2f49f747376dfcc760a03982957816bc91905dcecb2fc93462",
+    "image": "534fab6b62f3ee6a52d4c822d8bd80f83dc8831c3b3849e099b1fb7bac67a200"
+  },
+  "smooth.png": {
+    "from": "6f1871b70f790d829a447444f390df545a1ea195baa7415b06a5b7e69e14abf5",
+    "image": "9199625a264b5b2b2e431000176d8dd70166d2b0c00d3ed5f59390a4695d8102"
+  }
+}

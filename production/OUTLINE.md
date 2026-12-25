@@ -10,7 +10,7 @@ Each line under a chapter is one topic, and so one spread. Only what is marked *
    - Move, rotate and scale: **drafted**
    - Extrude and inset: **drafted**
    - Split and merge: **drafted**
-   - Smooth, sharp and creased
+   - Smooth, sharp and creased: **drafted**
 3. **The scene**: names, groups and shared shapes; curves; the four views
 4. **Materials**: giving a mesh a material; a material for some of its faces; images and texture sets;
    building a pattern
@@ -29,6 +29,9 @@ These hold for release 0.3.0.
 - No command deletes an item, and the cylinder and cone have no end caps.
 - A shaded view shows only a material's base color, so pictures of materials have to be renders or
   captures of a rendered view.
+- A smooth mesh with few sides renders with black slivers or patches where its faces turn away from the
+  camera. A view doesn't show them. Add sides, or leave the mesh flat.
+- Creases have no effect in a view or a render, because nothing in the editor subdivides a mesh.
 
 ## Next
 
