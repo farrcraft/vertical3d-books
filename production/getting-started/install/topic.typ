@@ -172,7 +172,8 @@
       The editor needs a graphics driver that supports Vulkan 1.3. Update the driver first, from the
       website of whoever made your graphics card.
 
-      If that doesn't help, open `v3d.log` in #whole("%APPDATA%\\Vertical3D\\Editor"). The last lines say why the
+      If that doesn't help, open `v3d.log` in #whole("%APPDATA%\\Vertical3D\\Editor"). On Linux it's in
+      #raw("~/.var/app/com.farrcraft.Vertical3D/data/Vertical3D/Editor"). The last lines say why the
       editor stopped. It also stops when it can't find the script you named.
     ],
     panel([Try it: look around the robot], accent: accent)[
