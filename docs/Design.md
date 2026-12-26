@@ -57,7 +57,8 @@ from the volume's `book.typ`.
 ## Versions
 
 Each volume has a version of its own, set in its `book.typ` and tagged with the volume's name, such as
-`production-v0.1.0`. The cover names the Vertical3D release the volume describes.
+`production-v0.1.0`. The cover names the Vertical3D release the volume describes. [Releasing.md](Releasing.md)
+says how a version is published.
 
 ## The pictures
 

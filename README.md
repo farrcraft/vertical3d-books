@@ -12,6 +12,10 @@ The reference manual stays in the vertical3d repository, and is published at
 https://farrcraft.github.io/vertical3d/. These books teach, and link to it for the details. They
 describe one release of Vertical3D, the one pinned in [shared/tools.json](shared/tools.json).
 
+**Read it:** [the latest Production PDF](https://github.com/farrcraft/vertical3d-books/releases/latest/download/vertical3d-production.pdf).
+The models it uses are on [the same release](https://github.com/farrcraft/vertical3d-books/releases/latest), and
+[CHANGELOG.md](CHANGELOG.md) says what is in each version.
+
 ## Build a volume
 
 You need Windows, Node 26, and Git LFS.
@@ -41,7 +45,7 @@ node scripts/pictures.ts --check            # make nothing, and list the picture
 | `shared/fonts/`, `shared/icons/` | The only fonts a build uses, and the editor's icons |
 | `shared/tools.json` | The versions of Typst and Vertical3D, and nowhere else |
 | `scripts/` | Fetching the tools, making the pictures, building the PDFs |
-| `docs/` | [Roadmap.md](docs/Roadmap.md), what is left to do. [Design.md](docs/Design.md), how to write a topic. [Research.md](docs/Research.md), the research behind the books |
+| `docs/` | [Roadmap.md](docs/Roadmap.md), what is left to do. [Design.md](docs/Design.md), how to write a topic. [Research.md](docs/Research.md), the research behind the books. [Releasing.md](docs/Releasing.md), how to publish a volume |
 
 ## License
 
