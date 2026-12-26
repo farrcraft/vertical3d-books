@@ -25,7 +25,11 @@ function run(program: string, args: readonly string[]): void {
     }
 }
 
-/** The lines under a version's heading in the changelog, up to the next version's. */
+/**
+ * The lines under a version's heading in the changelog, up to the next version's. A release's page shows
+ * every line break, so the lines of a paragraph or a list item are joined into one. The changelog has no
+ * code blocks, which this would join too.
+ */
 function notes(heading: string): string {
     const lines = readFileSync(path.join(ROOT, 'CHANGELOG.md'), 'utf8').split(/\r?\n/);
     const start = lines.indexOf(heading);
@@ -38,7 +42,8 @@ function notes(heading: string): string {
     if (section === '') {
         throw new Error(`CHANGELOG.md has nothing under "${heading}"`);
     }
-    return `${section}\n`;
+    const joined = section.replace(/(?<=\S)\n[ \t]*(?=[^\s#|>])(?![-*+] |\d+\. )/g, ' ');
+    return `${joined}\n`;
 }
 
 const target = /^([a-z]+)(?:-v(\d+\.\d+\.\d+)(?:-rc\.\d+)?)?$/.exec(process.argv[2] ?? '');
