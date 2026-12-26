@@ -32,12 +32,7 @@ The aim is that someone who has never opened the editor can finish a picture wit
 
 A preview of Production, `production-v0.1.0`: Getting started, Modeling, and the still life.
 
-**The book needs**
-
-- [ ] Alt text on every picture and icon. Typst's `--pdf-standard ua-1` build fails without it. Once it
-      passes, make it the screen build's standard so that a missing one stops the build.
-
-**The process needs**
+The book is ready. The process needs:
 
 - [ ] `CHANGELOG.md`, with a section for each volume's versions.
 - [ ] A `release` workflow, started by a tag such as `production-v0.1.0`. It runs the checks, builds the

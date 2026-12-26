@@ -44,6 +44,11 @@ built-in way to wrap text around one.
 The build stops at a page that runs over onto the next one, and names it. It also stops if a workshop has
 an odd number of pages.
 
+The screen build meets PDF/UA-1, the standard for accessible PDFs, so it also stops at a picture without alt
+text and at a heading that skips a level. Write alt text that says what the picture shows, for someone who
+can't see it, and leave the explaining to the caption. An `icon` has none, because the tool's name is always
+beside it. Don't put a picture in a page's background, which a screen reader skips. Use `full-page`.
+
 The build fills in the contents page from the chapters, topics, and workshops in `book.typ`.
 
 To add a topic or a workshop, make a directory in its chapter with `topic.typ` and `pictures.ts`, and include it
