@@ -1,0 +1,47 @@
+name: release
+# A pushed tag production-vX.Y.Z, or production-vX.Y.Z-rc.N for a release candidate, publishes a GitHub
+# release with the volume's screen PDF and its models, once every check has passed. docs/Releasing.md
+# says what to do before pushing one.
+on:
+  push:
+    tags: ['production-v*']
+# never cancelled by another push, which could stop it halfway through publishing
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
+permissions:
+  contents: read
+jobs:
+  # A release restores nothing from the cache. Any run on main can write it, so a release that used it
+  # would be built with whatever that run left there.
+  check:
+    uses: ./.github/workflows/check.yml
+    cache-mode: none
+  # The files are attested, so a reader can check that they were built here, from the tagged commit.
+  release:
+    needs: check
+    runs-on: ubuntu-26.04
+    timeout-minutes: 10
+    cache-mode: none
+    permissions:
+      contents: write
+      id-token: write
+      attestations: write
+    steps:
+    - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+      with:
+        name: release
+        path: dist
+    - uses: actions/attest-build-provenance@4d101475d8b20a2381f78447822ac1eab6504dd8 # v4.2.2
+      with:
+        subject-path: dist/release/*
+    - name: Publish the release
+      env:
+        GH_TOKEN: ${{ github.token }}
+        GH_REPO: ${{ github.repository }}
+        TAG: ${{ github.ref_name }}
+      run: |
+        # the README links to the latest release, which a candidate must not become
+        kind=(--latest)
+        case "$TAG" in *-rc.*) kind=(--prerelease) ;; esac
+        gh release create "$TAG" dist/release/* --verify-tag --title "Production ${TAG#production-v}" --notes-file dist/notes.md "${kind[@]}"

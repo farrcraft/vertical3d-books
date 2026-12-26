@@ -32,18 +32,13 @@ The aim is that someone who has never opened the editor can finish a picture wit
 
 A preview of Production, `production-v0.1.0`: Getting started, Modeling, and the still life.
 
-The book is ready. The process needs:
+The book and the `release` workflow are ready.
 
-- [ ] `CHANGELOG.md`, with a section for each volume's versions.
-- [ ] A `release` workflow, started by a tag such as `production-v0.1.0`. It runs the checks, builds the
-      screen PDF, and creates a GitHub release with the PDF, a zip of the volume's models, and the
-      changelog section as its notes. "Install" sends readers to `shared/models` for `robot.ts`, so point it
-      at the zip then. vertical3d's `release.yml` is the pattern, including its
-      attestation of the files.
-- [ ] The print PDF stays out of releases until milestone 5, so nobody prints from an unchecked file.
-- [ ] `docs/Releasing.md`: look at every page, read the text against the pinned manual, tag, then download
-      the published PDF and open it.
-- [ ] A link to the latest PDF from the README and from the vertical3d site.
+- [ ] Publish it, following [Releasing.md](Releasing.md). Try the workflow with `production-v0.1.0-rc.1` first,
+      since a published release can't be changed. The README's link to the PDF works from then on.
+- [ ] A link to the latest PDF from the vertical3d site.
+
+The print PDF stays out of releases until milestone 5, so nobody prints from an unchecked file.
 
 ## 4. The rest of Production
 

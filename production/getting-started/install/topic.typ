@@ -137,11 +137,12 @@
     columns: (1fr, 1.72in, 1.72in),
     column-gutter: 0.2in,
     [
-      The robot comes as a script, which builds it in the editor a piece at a time. Look in `shared/models` at
-      #link("https://github.com/farrcraft/vertical3d-books")[*github.com/farrcraft/vertical3d-books*],
-      open `robot.ts`, and click the download button above the code.
+      The robot comes as a script, which builds it in the editor a piece at a time. Download
+      #whole("vertical3d-production-models.zip") from
+      #link("https://github.com/farrcraft/vertical3d-books/releases")[*github.com/farrcraft/vertical3d-books/releases*]
+      and unpack it.
 
-      In File Explorer, go to the folder you saved it in. Click the address bar, type `cmd`, and press
+      In File Explorer, go to the folder that now holds `robot.ts`. Click the address bar, type `cmd`, and press
       #key("Enter"). Then type the line below.
     ],
     {
@@ -155,7 +156,7 @@
   )
   #typed(raw("\"C:\\Program Files\\Vertical3D\\vertical3d.exe\" --script robot.ts"))
 
-  If you used the zip, put the path of your own `vertical3d.exe` between the quotation marks. On Linux, save
+  If you run the editor from its zip, put the path of your own `vertical3d.exe` between the quotation marks. On Linux, put
   `robot.ts` in your documents folder, open a terminal there, and type this instead:
 
   #typed(raw("flatpak run com.farrcraft.Vertical3D --script robot.ts"))

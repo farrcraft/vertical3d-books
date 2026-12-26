@@ -10,6 +10,8 @@ on:
   push:
     branches: [main]
   pull_request:
+  # release.yml runs these checks on a tag, and publishes the files they leave
+  workflow_call:
 permissions:
   contents: read
 concurrency:
@@ -50,9 +52,13 @@ jobs:
     - name: Types
       if: ${{ !cancelled() }}
       run: npm run typecheck
-    - name: Build for the screen
+    # the screen PDF, the models, and the notes, as a release publishes them. A tag has to name the
+    # version in book.typ
+    - name: Build for the screen, and put a release together
       if: ${{ !cancelled() }}
-      run: node scripts/build.ts production
+      env:
+        TARGET: ${{ github.ref_type == 'tag' && github.ref_name || 'production' }}
+      run: node scripts/release.ts $env:TARGET
     - name: Build for print
       if: ${{ !cancelled() }}
       run: node scripts/build.ts production --print
@@ -61,4 +67,11 @@ jobs:
       with:
         name: production
         path: out/*.pdf
+        if-no-files-found: error
+    - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+      with:
+        name: release
+        path: |
+          out/release
+          out/notes.md
         if-no-files-found: error
