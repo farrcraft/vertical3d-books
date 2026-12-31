@@ -1,0 +1,58 @@
+{
+  "body-alone.png": {
+    "from": "16801713adb6a31bcf1206bf8b9eda154db4067c6a39586104d7ccf7dc00675d",
+    "image": "89aef3460182d8a53806936022252499b05a77c9a4fb2913bab550deddd35e7d"
+  },
+  "group-copy.png": {
+    "from": "632fb35be102445e3e0fe068e06bb4f239a5df6f815a432e361b907eb1b0df5e",
+    "image": "968297b617ddf09a466e6c18831c97f5903c36aa2dadcf6561c3ddf083a7589b"
+  },
+  "group-turned.png": {
+    "from": "857b8fb2879bf87a288f7c6c7b63862ec784fc7e21aafbeb8ac45158fac7eef5",
+    "image": "820ea0935b4a56816912b860a8d60b1c94005ed16ba6c66da31d7444cae10dc5"
+  },
+  "group.png": {
+    "from": "0ee075dec424820025c660515f8eaed3208fdecdce53b3c6f577ca9013e0320a",
+    "image": "7ce2377cd03d6e29a2721c4b47e3650388aab82c8c6906791ff2d7063fb2c5e4"
+  },
+  "head-alone.png": {
+    "from": "8ecc8ed01900e6846de4906646b19db9f43fe3e223f7a0071d373a6b072fa169",
+    "image": "5ef74fcd52f9458169178973a2298b2581cea52ba2950ebfc246d8d6918d0a64"
+  },
+  "head-parent.png": {
+    "from": "a5002eebd18feb706ba0a02ee07d9efcd9cd9cf47fa47d8f60d50d1e0186d77b",
+    "image": "8fccc9f9b81627ebf91b41ce23aef12a715aec73c3fe04804e816db29a663453"
+  },
+  "hidden.png": {
+    "from": "c596c1fb9ec5edab18feca2be866a2a10e19bb67d052737d970c3e665e39a649",
+    "image": "e33359cddc4b155522cb491d8d488fc317b4eb8e5d0370fef169d82209482170"
+  },
+  "isolated.png": {
+    "from": "c41ed7a04f102950c05b0bdb4a263723c51f7b5d27a1aaf2378b7b56bfb12b8b",
+    "image": "4c9b3a96f71974a042ee4d01ce31544b3a921ff5be40e510374f3a1a70ae8678"
+  },
+  "named.png": {
+    "from": "3b798069221517aab8ef3dfc7dbcdbdbf706e67501e8282633449499b42183dc",
+    "image": "770e7b728ea33081257288225feba03887a3cc5183db4dba0710a7bc68c22a3e"
+  },
+  "pillars-both.png": {
+    "from": "fe56537e90cc1f0991324eee64af877c16fb78e1b1963d5b0f92617771549cc9",
+    "image": "8f41e039f60477a0a33fbf1809a146413add5f6c2922667dd443a2190bc16880"
+  },
+  "pillars-one.png": {
+    "from": "e1a0ced4290e2b8006fcfaec245d225b0770da2bbad4db377c49143db14e728f",
+    "image": "bdf40a483f45dcaa411010e02536b7b70a307b6f50b5bcd8cd80eace16c2bd7b"
+  },
+  "pillars.png": {
+    "from": "4bc005702e4f6951d4530426cf624c402065d2bad8232646f3f47f086ced6032",
+    "image": "dfe0be17353b5095f57af53e437492fd2ab1235f6d1f645fcb32a69790e0b8e2"
+  },
+  "shared.png": {
+    "from": "87907eeb2423f03da78cf56aa44da519c63e4cf83d9e5f110fd11f231960282c",
+    "image": "d5ec46f4268b4515daa65d8dac9582baafdf6115bfcd3d84aee946dc17d5ee50"
+  },
+  "unnamed.png": {
+    "from": "bbdb732e84a6b11305f9598c5793b0a657d31e60b1a862b51a9113a7f7bb5063",
+    "image": "fbee632f7b4e282dc18cb405873f3b72afbb6912a42080462d9865d98871a667"
+  }
+}

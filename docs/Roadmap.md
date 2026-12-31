@@ -42,8 +42,7 @@ The print PDF stays out of releases until milestone 5, so nobody prints from an 
 
 ## 4. The rest of Production
 
-- [ ] **The scene**, **Materials**, **Light**, **Camera**, **Animation**, **Characters**, and **Rendering**,
-      in that order. Light and Camera have no topics in the outline yet.
+- [ ] **Materials**, **Light**, **Camera**, **Animation**, **Characters**, and **Rendering**, in that order. Light and Camera have no topics in the outline yet.
 - [ ] Before writing Materials, make one test picture of a mesh that wears a material. The picture script
       hasn't been tried with one.
 - [ ] Add moving work in and out to the outline: importing glTF and USD, and exporting glTF, USD, and RIB.

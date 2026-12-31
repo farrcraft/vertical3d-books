@@ -25,7 +25,7 @@ import { pathToFileURL } from 'node:url';
 import { parseArgs } from 'node:util';
 
 import { OUT, PINNED, ROOT, VERTICAL3D } from './lib/paths.ts';
-import type { Capture, Picture, Render, View } from './lib/picture.ts';
+import type { Area, Capture, Picture, Render, View } from './lib/picture.ts';
 
 const STAGE = path.join(OUT, 'stage');
 const HOME = path.join(OUT, 'home');
@@ -118,16 +118,19 @@ function capture(picture: Capture, image: string): void {
     if (picture.layout === 'shipped') {
         copyFileSync(path.join(VERTICAL3D, 'data', 'vertical3d', 'layout.json'), layout);
     } else {
-        writeJson(layout, {
-            workspaces: [{ name: 'Perspective', root: { editors: [{ kind: 'viewport', camera: 'Perspective' }] } }],
-        });
+        const root: Area = typeof picture.layout === 'object' ? picture.layout : { editors: [{ kind: 'viewport', camera: 'Perspective' }] };
+        writeJson(layout, { workspaces: [{ name: 'Perspective', root }] });
     }
     const shipped = JSON.parse(readFileSync(path.join(VERTICAL3D, 'data', 'vertical3d', 'cameras.json'), 'utf8')) as {
         cameras: Record<string, unknown>[];
     };
     const { eye, lookAt, fov } = picture.view;
     writeJson(path.join(data, 'cameras.json'), {
-        cameras: shipped.cameras.map((camera) => (camera['name'] === 'Perspective' ? { ...camera, eye, lookat: lookAt, fov } : camera)),
+        cameras: shipped.cameras.map((camera) => ({
+            ...camera,
+            ...(camera['name'] === 'Perspective' ? { eye, lookat: lookAt, fov } : {}),
+            ...picture.cameras?.[camera['name'] as keyof NonNullable<Capture['cameras']>],
+        })),
     });
     // the editor keeps the last arrangement of a project, which would replace the layout above
     rmSync(HOME, { recursive: true, force: true });
@@ -212,7 +215,7 @@ function sha256(data: string | Uint8Array): string {
 
 /** Changes when the release, the model, the picture's entry, or the book's own lighting does. */
 function madeFrom(picture: Picture): string {
-    const settings = picture.kind === 'capture' ? [picture.window, picture.crop, picture.view, SETTLED, ...(picture.layout === undefined ? [] : [picture.layout])] : relight(SAMPLE, picture);
+    const settings = picture.kind === 'capture' ? [picture.window, picture.crop, picture.view, SETTLED, ...(picture.layout === undefined ? [] : [picture.layout]), ...(picture.cameras === undefined ? [] : [picture.cameras])] : relight(SAMPLE, picture);
     return sha256(JSON.stringify([PINNED.vertical3d.version, picture.kind, sceneScript(picture), settings]));
 }
 

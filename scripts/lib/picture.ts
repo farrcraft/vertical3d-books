@@ -23,8 +23,28 @@ export interface Capture extends Base {
     window: [number, number];
     /** The rectangle kept, as x, y, width and height in the window's pixels. */
     crop: [number, number, number, number];
-    /** 'shipped' for the areas a new user sees, with their own views. Default 'one-view', the Perspective view alone. */
-    layout?: 'one-view' | 'shipped';
+    /**
+     * 'shipped' for the areas a new user sees, with their own views, or areas of the picture's own. Default
+     * 'one-view', the Perspective view alone.
+     */
+    layout?: 'one-view' | 'shipped' | Area;
+    /** Changes to the release's fixed views, by name. The Perspective view also takes the picture's `view`. */
+    cameras?: Partial<Record<'Front' | 'Back' | 'Left' | 'Right' | 'Top' | 'Bottom' | 'Perspective', FixedView>>;
+}
+
+/** An area of the editor's window, or a split into several, as the release's layout.json writes them. */
+export type Area =
+    | { split: 'horizontal' | 'vertical'; share?: number; children: readonly Area[] }
+    | { share?: number; editors: readonly { kind: string; camera?: string; shading?: string }[] };
+
+/** Where a fixed view looks, and how much it shows. */
+export interface FixedView {
+    eye?: [number, number, number];
+    lookat?: [number, number, number];
+    /** Half the height an orthographic view shows, in the scene's units. */
+    zoom?: number;
+    /** Whether the view is orthographic, as every one but Perspective is. */
+    orthographic?: boolean;
 }
 
 /** A scene built in the editor, exported as RIB, relit here and rendered by moya. */
