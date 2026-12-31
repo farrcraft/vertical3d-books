@@ -66,7 +66,8 @@ A topic's `pictures.ts` lists what to make. There are two kinds.
 
 - **A capture** is the editor's own window, cropped. Use a window about 900 pixels wide: the handles are
   a fixed size in pixels, so a larger window makes them small on the page. It shows one view, unless it
-  sets `layout: 'shipped'` for the whole window as a new user sees it.
+  sets `layout: 'shipped'` for the whole window as a new user sees it, or lists areas of its own there, such as a
+  view beside the outliner. `cameras` aims and zooms the flat views.
 - **A render** builds the scene in the editor, exports it as RIB, and renders it with moya under the
   book's lights. It is cut out on white unless it names a set of its own. Anything without a material
   gets the book's slightly glossy surface. With `set: 'exported'` it keeps the scene's own lights and
@@ -94,7 +95,9 @@ These hold for release 0.4.0. Each has a workaround in place, and is worth raisi
 | A command that selects items | Move one face of each item by nothing, which selects the item, then choose the Object mask |
 | A command that aims a view, or switches off the grid | The view's camera is written into the release's `cameras.json` before each capture. The grid stays |
 | A capture without notices | The capture waits 420 frames, until the last notice has faded |
-| Hiding a group's box | Models are left ungrouped |
+| A command that sets an item's parent | The items are placed where the parent would have carried them |
+| A command that checks a curve's Ribbons, or sets its Width | The curve is exported as USD and imported again, which turns Ribbons on. Its scale makes it wider |
+| Hiding a group's box | Models are left ungrouped, unless the picture is about groups |
 
 ## Changing the release
 

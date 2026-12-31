@@ -1,0 +1,54 @@
+{
+  "back.png": {
+    "from": "02a1aeedbd40d7df147224a4dbc9110cb2fb4d2753aed17a100b14fa94f7326a",
+    "image": "b4c8d2cd278794b5a09a71ad3790ac69222503e294be825bb086653127b50ddb"
+  },
+  "bottom.png": {
+    "from": "01f950fbdcc8167bfee2e6e447a76e559165e68d9c18bfd338a513df89213351",
+    "image": "8c93e30d56fc27d5e1ffe6088068357358ebc9b2217d49dd871cbce0017468ac"
+  },
+  "done.png": {
+    "from": "c4a508708bd0337c945e0b2b1e7164892c782f298f8f9ae0594e714bd622ea71",
+    "image": "3b1505be144215752c6c6417b00a78625425b94fe94e6d40affaf53f87cfd2d4"
+  },
+  "four.png": {
+    "from": "b73574991479078bd4a58b5c440e98b7eeb5a38565c1f9eb51ee829900c15d1f",
+    "image": "ed248c75b5511b2f4e7aa9bdb5c390352b60d09e530f8af423d1b118008806c6"
+  },
+  "front-drag.png": {
+    "from": "6e15b99671ee6f5729aef0a782e0cb2345fd4171138feefe223980edd26581fe",
+    "image": "090f2370a61f2eb522644a18eae5aecf3f9c0e593ffa66fe881f5431d81fb178"
+  },
+  "front.png": {
+    "from": "13b6daf777e86a47b67307bcca464ef3de694e561434ec5062c1f05d8b410f41",
+    "image": "e71d2244dbdf420c459a574a2ccf839a7fe3a1ae826d7cee9678011ce70056de"
+  },
+  "gizmo.png": {
+    "from": "fcab52cfa0d9304601ace33f5a070e7efa54be9f0b2f95041d276f1682c81e9c",
+    "image": "2d3f11325671229783a9de663f29665ca1cffd15c8001561148e1ba745b2de5b"
+  },
+  "left-drag.png": {
+    "from": "09e09fb4d051d7911c8643f748d49ca222724feb0031d9fc30415b93801b4a60",
+    "image": "6eadc58348340724edafc4fecb23d71ef561ca3e40d2119fd74a7a72e2ef8f6d"
+  },
+  "left.png": {
+    "from": "7b70bec20101514e4cb7e5d49a4745aab9df6252653f1d5a079d4eafa08cf432",
+    "image": "4b2ae54ee3cb86150af1597b43c1f2bffaf482ef3cfb65c83030d91b457f4378"
+  },
+  "orthographic.png": {
+    "from": "c7b9a90af39755c7c0c800f22482c8e6c73aea1aae65f6cfee19086edd7cfc89",
+    "image": "ce8188a77ce2a1b06307cb030c7d85526d4f8431712dc751995da9203d6c34b5"
+  },
+  "perspective.png": {
+    "from": "3ebdd19151c3973ac8e72ca99c2f1e600bce95184c27fdb942c9e1bc25786aab",
+    "image": "8569342adbdab554e96a71626ab64e8d52cc48462bfc41330a183cbc1d10094d"
+  },
+  "right.png": {
+    "from": "70a3f75eecca7b52bf612e0190a27ba3743fa00322be52c0e11e59f508cdb3ed",
+    "image": "dbe36e6c57ebc69c65e354dd76caac77b56626862296309d2409aba9f8e46d0b"
+  },
+  "top.png": {
+    "from": "482179d2aba022b76c742b2dcd4fb5b50b765857df19048008146b8222a66e1b",
+    "image": "22a663d84ec17bb452c3c98773aab1bedb5ac1b4577d29f357b4e772e0ad0826"
+  }
+}

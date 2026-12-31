@@ -13,8 +13,8 @@
     alt: "An orange robot waves from among a teal bottle, a tumbler with an orange straw, and a wedge of yellow cheese, all as big as it is.",
   ),
   about: [
-    This is a preview. It has the first two chapters, Getting started and Modeling, and a workshop that uses
-    them both. The later chapters, such as materials, light, and animation, aren't written yet. Until they
+    This is a preview. It has the first three chapters, Getting started, Modeling, and The scene, and a
+    workshop. The later chapters, such as materials, light, and animation, aren't written yet. Until they
     are, the manual at #address(manual) covers those parts of the program.
   ],
 )
@@ -30,5 +30,10 @@
 #include "modeling/extrude-and-inset/topic.typ"
 #include "modeling/split-and-merge/topic.typ"
 #include "modeling/smooth-sharp-and-creased/topic.typ"
+
+#include "scene/chapter.typ"
+#include "scene/names-groups-and-shared-shapes/topic.typ"
+#include "scene/curves/topic.typ"
+#include "scene/the-four-views/topic.typ"
 
 #include "workshops/still-life/topic.typ"

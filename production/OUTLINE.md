@@ -14,7 +14,10 @@ Each line under a chapter is one topic, and so one spread. A workshop can take s
    - Extrude and inset: **drafted**
    - Split and merge: **drafted**
    - Smooth, sharp and creased: **drafted**
-3. **The scene**: names, groups and shared shapes; curves; the four views
+3. **The scene** (opening drafted)
+   - Names, groups and shared shapes: **drafted**
+   - Curves: **drafted**
+   - The four views: **drafted**
 4. **Materials**: giving a mesh a material; a material for some of its faces; images and texture sets;
    building a pattern
 5. **Light**
@@ -38,6 +41,7 @@ These hold for release 0.4.0.
   captures of a rendered view.
 - A smooth mesh with few sides renders with black slivers or patches where its faces turn away from the
   camera. A view doesn't show them. Add sides, or leave the mesh flat.
+- A curve made in the editor has four points and no way to add more. It renders white, and can't wear a material.
 - Creases have no effect in a view or a render, because nothing in the editor subdivides a mesh.
 
 ## Next
