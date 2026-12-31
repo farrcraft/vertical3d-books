@@ -47,9 +47,9 @@
     column-gutter: 0.2in,
     download("Installer", "Windows", raw("vertical3d-" + release + "-\nwindows-x64-setup.exe"), "126 MB",
       ([The one to get.], [It adds the editor to the Start menu, and Windows can uninstall it for you.])),
-    download("Zip", "Windows", raw("vertical3d-" + release + "-\nwindows-x64.zip"), "279 MB",
+    download("Zip", "Windows", raw("vertical3d-" + release + "-\nwindows-x64.zip"), "272 MB",
       ([For a computer you don't manage.], [The same files, with nothing to install.])),
-    download("Flatpak", "Linux", raw("vertical3d-" + release + "-\nlinux-x86_64.flatpak"), "238 MB",
+    download("Flatpak", "Linux", raw("vertical3d-" + release + "-\nlinux-x86_64.flatpak"), "242 MB",
       ([One file for any distribution.], [You need Flatpak itself first. There is no download for the Mac.])),
   ) + v(1fr) + [
     === On Windows, with the installer
@@ -119,8 +119,8 @@
     [
       You get four views of an empty scene, with the outliner and the properties editor on the right.
 
-      Choose #menu("Help", "About Vertical|3D") and check that the version is #release. In another
-      release, some menus and pictures won't match this book.
+      Click the cube at the left end of the menu bar, choose #ui("About Vertical|3D"), and check that the
+      version is #release. In another release, some menus and pictures won't match this book.
 
       #key("Escape") closes the editor. It asks first if you have changes to save.
     ],

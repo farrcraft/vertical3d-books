@@ -80,7 +80,7 @@
       [
         Everything you add lands in the same place. Press #key("1") and then #key("4"), and the cone is
         inside the cube where you can't see it. It's selected, though, so press #key("W") and drag it out
-        by an arrow.
+        by an arrow. A copy made with #box[#key("Ctrl") #key("D")] starts on top of its original in the same way.
       ],
       {
         image("images/stacked.png", alt: "A gray cube with the Move handles at its center. No cone can be seen.")
@@ -152,12 +152,12 @@
       lets you click a light that is behind a mesh.
     ],
     panel([Getting rid of a mesh], accent: accent)[
-      The editor has no command that deletes an item. If you've just made it, #key("Ctrl") #key("Z")
-      takes it away.
+      Select it and press #key("Ctrl") #key("Delete"). The whole mesh goes, even if you've picked only
+      one of its faces. #key("Delete") alone is for the keys of an animation.
 
-      Otherwise, select it and clear #ui("Shown in renders") on the #ui("Item") tab of the properties
-      editor. Then press #key("Ctrl") #key("H") to hide it in the views. Hiding alone isn't enough,
-      because a hidden mesh still renders.
+      To leave a mesh out for now, clear #ui("Shown in renders") on the #ui("Item") tab of the
+      properties editor, and press #box[#key("Ctrl") #key("H")] to hide it in the views. Hiding alone isn't
+      enough, because a hidden mesh still renders.
     ],
   )
 ]

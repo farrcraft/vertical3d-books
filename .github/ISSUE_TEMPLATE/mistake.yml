@@ -35,5 +35,5 @@ body:
     id: vertical3d
     attributes:
       label: Your version of Vertical3D
-      description: Only if the program doesn't match the book. Choose Help > About Vertical|3D to see it.
-      placeholder: 0.3.0
+      description: Only if the program doesn't match the book. Click the cube at the left end of the menu bar and choose About Vertical|3D to see it.
+      placeholder: 0.4.0
