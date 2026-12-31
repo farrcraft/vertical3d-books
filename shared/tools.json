@@ -6,9 +6,9 @@
     "strip": 1
   },
   "vertical3d": {
-    "version": "0.3.0",
+    "version": "0.4.0",
     "url": "https://github.com/farrcraft/vertical3d/releases/download/v{version}/vertical3d-{version}-windows-x64.zip",
-    "sha256": "0e63529a7c9dcefb6437805afe8ed36c82821e21449b4fb33c6c027ed69a39bc",
+    "sha256": "b50c4c62f5cd8d9b5d96ae51b029805cbea63a99fee6971a123da2a06d1c3342",
     "strip": 0
   }
 }

@@ -87,7 +87,7 @@ runs the programs isn't noticed, so make the pictures again after one.
 
 ### What the editor cannot do from a script
 
-These hold for release 0.3.0. Each has a workaround in place, and is worth raising in vertical3d.
+These hold for release 0.4.0. Each has a workaround in place, and is worth raising in vertical3d.
 
 | Missing | Workaround |
 |---|---|

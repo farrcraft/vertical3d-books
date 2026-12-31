@@ -377,7 +377,8 @@
         red of 0.45, and a green of 0.65. It comes from the right and cools the brown shadows to gray. Keep it dim, because it casts
         shadows of its own.
 
-        Then change what's on the table. A second tumbler needs only steps 5 and 6 again. The lampshade from "Smooth,
+        Then change what's on the table. For a second tumbler, select the first
+        one and its straw, press #box[#key("Ctrl") #key("D")], and drag the copies clear of them. The lampshade from "Smooth,
         sharp, and creased" makes a bowl if you widen the top rim instead of narrowing it.
 
         Try the arrangement too. Slide the cheese to the right until you can see a gap between it and the bottle, render

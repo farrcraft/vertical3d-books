@@ -59,7 +59,7 @@
   numbered(
     image("images/window.png", width: 100%, alt: "The editor's window. A bar of menus and tabs runs along the top and a column of tool buttons down the left. Four views of the robot fill the middle, the outliner and the properties editor are on the right, and a status bar runs along the bottom."),
     above: ((1, 6, 496), (2, 512, 878), (3, 1030, 1274)),
-    inside: ((4, 15, 345), (5, 610, 545), (6, 1215, 112), (7, 1153, 750), (8, 760, 846)),
+    inside: ((4, 15, 392), (5, 610, 545), (6, 1215, 112), (7, 1200, 314), (8, 760, 846)),
   ) + v(1fr) + grid(
     columns: (1fr, 1fr),
     column-gutter: 0.3in,
@@ -139,11 +139,13 @@
   === The tool shelf
 
   #grid(
-    columns: (1fr,) * 9,
+    columns: (1fr,) * 11,
     button("select", [Select], letter: "Q"),
     button("move", [Move], letter: "W"),
     button("rotate", [Rotate], letter: "E"),
     button("scale", [Scale], letter: "R"),
+    button("draw-joints", [Draw Joints], letter: "D"),
+    button("brush", [Paint Weights], letter: "B"),
     button("extrude", [Extrude Face]),
     button("inset", [Inset Face], letter: "I"),
     button("split-face", [Split Face]),
@@ -152,8 +154,9 @@
   )
 
   #v(0.04in)
-  The first four stay on until you pick another. The other five change the parts of a mesh you have
-  selected, once for each click. The chapter on modeling covers them all.
+  The first six stay on until you pick another. The last five change the parts of a mesh you have
+  selected, once for each click. The chapter on modeling covers all of them except #ui("Draw Joints") and
+  #ui("Paint Weights"), which are for bending a character.
 
   #v(1fr)
   === Three more workspaces

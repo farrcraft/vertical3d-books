@@ -3,7 +3,7 @@
 #show: volume.with(
   title: "Making Pictures with " + brand,
   subtitle: [Modeling, light, and animation with the editor and moya],
-  version: "0.1.0",
+  version: "0.2.0",
   edition: [Preview],
   cover: image(
     "images/cover.png",
