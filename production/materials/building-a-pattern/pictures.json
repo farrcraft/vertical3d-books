@@ -1,0 +1,38 @@
+{
+  "chain.png": {
+    "from": "712fc5c4ae27739ec72a2428e8882438ec52529b1185778ef0374fc7d0f937ff",
+    "image": "d9fcc977177e62645d45240e6180b8198cfcbcc8105bd210e25bb00b1e574016"
+  },
+  "colors.png": {
+    "from": "fd06ef8caa7c6ad14b238ad5f13d1f19bffb50923b54c4597a52dd17567adb2e",
+    "image": "f534579f1d26be90ae9de1bdc604b233ee023d7912ce34c669c2d57dc52581bd"
+  },
+  "linked.png": {
+    "from": "134c8bcbb04a4152d55abd83ea2a60636e7dc165b92704a74ccdab40b9c8d6ba",
+    "image": "1a53356e5bd8c54e53bfb30e6f2b0c1da5510ec45ab31599358c274e045296c3"
+  },
+  "mixed.png": {
+    "from": "8562c902713c1060b59702c70086e6f4d01911d69f06a3d4bc445f8c5e68b42d",
+    "image": "acd986676eb542099923fbc4de77cfa4a6a1088a8ccf2c7feb46759b1c269ba1"
+  },
+  "new.png": {
+    "from": "3647d29378f0d0c432a708cb8bbaa0b602e8ee47dd8c9489af048851c63d5d57",
+    "image": "74dc343ee52d7d3126d0b0b333219c43b49313193dc12174aa88541f8e341a1a"
+  },
+  "raw.png": {
+    "from": "99da1f75d1f9e7974f3f8daddb4c2862c0d9020eb3e104c61d3a7ab7f4f6b25f",
+    "image": "b19a90b9fae92ea2cb993efbd0c9a3fe8efaaf95986538d94734e4f52563006b"
+  },
+  "smaller.png": {
+    "from": "fde6d389e9b18dad75e78668a72ad74f48195550db8cb16a8b7784f7ee13c5cf",
+    "image": "c6a72fbb47f54e722f550e2850aba8bf546e716cc7307cf85b565f0b2cf603b1"
+  },
+  "tiled.png": {
+    "from": "aff8a9404449feab5eebf276ddd64e3b2d3554fd158e093dcae7608efacc7fbd",
+    "image": "c7c5e1d6f10754574b2989acc4a045886c46975a150cf12a1cad44df1a5bd90b"
+  },
+  "worn.png": {
+    "from": "61f3cbd1fb34a1f3762c1db6e70c28979ab0a3c893750b700945530ee899bd17",
+    "image": "5af93774b084d09e40e7e4e47f28e646b455bd127673aeead1ff8d35e3f43027"
+  }
+}

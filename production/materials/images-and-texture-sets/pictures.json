@@ -1,0 +1,38 @@
+{
+  "color.png": {
+    "from": "2bdc9d9e72e88e3da4169701673fb221d0bca76295bc6bff453997a5190ca614",
+    "image": "d0d15fcc8baf1d0c21f7a56e085569177fa6dc044436947c150c1096202d890f"
+  },
+  "finished.png": {
+    "from": "b357f8bba4bd58173fb110f4a5ebd4c0b577b1d0acc90fed9ca091ab6a28f637",
+    "image": "cb247b536e0633932c3a77d038bc2f4fd9da8302b07aaf487c62c38f10e805d6"
+  },
+  "glow.png": {
+    "from": "c9c67ace21fc0d2d2546aaf1c0e9ba7bfe603a25ad5724e0ebc09b871de7de1e",
+    "image": "bd1ef3c39dedf855196d483c097089fdc49ca7da8ee830505feb1102a0f5c93c"
+  },
+  "metal.png": {
+    "from": "46d82285baf97b0775fbaafe1ab5efa4e9ba9773cd9e53ed17e09bcdafaf20f3",
+    "image": "1dfc66057b22e0b254a61849774ba76eb1d54df356342ef8f9785a34e29d8f37"
+  },
+  "no-uvs.png": {
+    "from": "07c57dc9d9335ff223ad2580ceaff564b9cf37a35967f2e8cbdb6c9e24163639",
+    "image": "ba391a484dcf871d3f301d0335d4ac8185164cfcc66ce0d1cd733b3275a80bf0"
+  },
+  "normal.png": {
+    "from": "64d9799462cbfc3a8cdd439c0d81a558406a04a4460d13796e7ea1af946c2ff8",
+    "image": "2edd58199f539abe36955f18c696804fc44f0febccbc96ea4fb4c11084324b03"
+  },
+  "row-color.png": {
+    "from": "7963824588f37fa8bf2506c2c52bc4ba699399cbe682b61b70d4fd85f6d6d158",
+    "image": "ce5d5ae1071586356d60284f5cffe26727a26928d6b4ebe8e7d3d88291decab4"
+  },
+  "row-number.png": {
+    "from": "baac041171b3a4f95aa67995eac3b10f46909b9eda1d706b8e4b02bec15194b2",
+    "image": "8acb240a1e29237eb823553f4a50301e4c40aab3a1b508d852821dbd7c1a4b17"
+  },
+  "set.png": {
+    "from": "6c261fe43c1524574ecd7e387cce2a6871506ce298b763b28c7e8315b23dfcff",
+    "image": "1a97d7bb852d9c3139aec48f3feab7c438be98c3cfb0a1a270f49ceb98c05a4f"
+  }
+}

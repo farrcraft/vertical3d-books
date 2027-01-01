@@ -79,6 +79,8 @@ function run(program: string, args: readonly string[], wrote: string): void {
     const result = spawnSync(path.join(STAGE, program), args, {
         cwd: STAGE,
         encoding: 'utf8',
+        // the headless editor prints every command it runs, and a model can take thousands
+        maxBuffer: 64 * 1024 * 1024,
         env: { ...process.env, USERPROFILE: HOME, APPDATA: path.join(HOME, 'AppData', 'Roaming') },
     });
     if (result.error !== undefined || result.status !== 0 || !existsSync(wrote)) {

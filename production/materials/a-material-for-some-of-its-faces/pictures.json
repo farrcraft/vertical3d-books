@@ -1,0 +1,38 @@
+{
+  "block-late.png": {
+    "from": "300b949d9144a8193f908675750da49e1d7ad753696c1dcf35a758b1baba5cc7",
+    "image": "7a9cbb6c1a42872194e01b272f58fa756c07c4611ec5de8f4b916dd781f00203"
+  },
+  "block-pulled.png": {
+    "from": "6c446407584aac6c1e4c15a4fc41031f0bf2b4adbd6e21b7498e6c23337a0dd4",
+    "image": "e1075fd7b9ccb9e2e8e6cf854440e85827e6e4227d6081db3573575a89d19393"
+  },
+  "block.png": {
+    "from": "3dc6b13cf68545d1cd99cb92e37aaa036d2a71a423af1280d55735d90da7236f",
+    "image": "874f206998788db9353ab2344b6a0bdbecb34f04c4e95ae31172f7278237225a"
+  },
+  "dressed.png": {
+    "from": "868639c47859b34dacf5de77770837de5ad9f38ebd98c59d4c0dee47734904c0",
+    "image": "1807cad96da9974071e762d00bea30c2041fb95210861a5bd7dfb5d813315a97"
+  },
+  "faces.png": {
+    "from": "4e6a7a44dcbb0d6098cb22cef36b5e61a1a7f2f820936411e86011cd7bc172a0",
+    "image": "7d70474404015de01ea66bb9e16ad4d2bbcd3090a9d039e5eb417517350dbd10"
+  },
+  "head.png": {
+    "from": "12f966b51d38b68e19825b515b15bc915c87971e993a29ff682795995df2d72a",
+    "image": "af1fc2384d3996eace922a0349e06a8bbb3644cebf52e4e367cc6f2d570bdf55"
+  },
+  "pillars.png": {
+    "from": "bef58a0fa135f04af717c5df1e0af504bd6887de38143aabe77527fa91a6d9d3",
+    "image": "d6931eaa89198f528480f40b594a7e890528d832438848081aab9fb65e55fb4e"
+  },
+  "slots.png": {
+    "from": "872013bf93e3e11aa3bd90f0f1a20f58e746dfdbbb104f26b8035dd120e6997a",
+    "image": "64fa6fc83c1e3269f4f0a4b9e846955458c70de82c0761b9729c79a57f0c5f28"
+  },
+  "visor.png": {
+    "from": "a290cac7ffa212a9680f14b510e5ac0bc3a7aed4bdd7e4ee9ba9a7dc9cbc05a8",
+    "image": "a8a9db61c8f00a05ad696e8449ddc62ea224c6f6b4fc385a85e852d47037aea0"
+  }
+}
