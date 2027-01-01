@@ -71,8 +71,13 @@ A topic's `pictures.ts` lists what to make. There are two kinds.
 - **A render** builds the scene in the editor, exports it as RIB, and renders it with moya under the
   book's lights. It is cut out on white unless it names a set of its own. Anything without a material
   gets the book's slightly glossy surface. With `set: 'exported'` it keeps the scene's own lights and
-  surfaces instead, for a picture that has to match what the reader's own render will show. No picture
-  has used one of the editor's materials yet.
+  surfaces instead, for a picture that has to match what the reader's own render will show. A mesh that
+  wears a material of the editor's keeps it in every set. White all around washes out metal and glass, so
+  the pictures of materials stand in the set in `production/materials/studio.ts`.
+
+A picture can use a file that ships with the release, such as an example's images. A render's script reads
+it from `../../stage/data`, and a capture's from `../../../../stage/data`, because a relative path starts at the
+project's directory.
 
 Aim for 300 pixels an inch: 600 pixels for a third of the page's width. A full-page picture is made at
 150 for now, because moya takes minutes on it.
@@ -97,6 +102,8 @@ These hold for release 0.4.0. Each has a workaround in place, and is worth raisi
 | A capture without notices | The capture waits 420 frames, until the last notice has faded |
 | A command that sets an item's parent | The items are placed where the parent would have carried them |
 | A command that checks a curve's Ribbons, or sets its Width | The curve is exported as USD and imported again, which turns Ribbons on. Its scale makes it wider |
+| A command that chooses a material or a pattern node | Selecting an item chooses the material in its first slot. A node can't be chosen, so its Node tab stays empty |
+| A command that moves the pattern graph, or opens its Add tab | The nodes are placed around the middle, and the area is made wide enough for them |
 | Hiding a group's box | Models are left ungrouped, unless the picture is about groups |
 
 ## Changing the release

@@ -11,7 +11,6 @@ Delete an item when it is done. When a decision is made, record it where it appl
 
 | Decision | Holds up | Suggestion |
 |---|---|---|
-| Where does painting a color go, now that the editor has materials? | Milestone 2 | In Materials, beside giving a mesh a material. A material hides the paint on the faces that wear it |
 | Is *Making Games with Vertical\|3D* the right title for Games? | Milestone 6 | Keep it, to match Production |
 | Is there a printed edition to buy, and from which printer? | Milestone 5 | Wait until the volume is nearly complete |
 | Which game runs through Games? | Milestone 6 | Wait for Production's first release |
@@ -42,12 +41,10 @@ The print PDF stays out of releases until milestone 5, so nobody prints from an 
 
 ## 4. The rest of Production
 
-- [ ] **Materials**, **Light**, **Camera**, **Animation**, **Characters**, and **Rendering**, in that order. Light and Camera have no topics in the outline yet.
-- [ ] Before writing Materials, make one test picture of a mesh that wears a material. The picture script
-      hasn't been tried with one.
+- [ ] **Light**, **Camera**, **Animation**, **Characters**, and **Rendering**, in that order. Light and Camera have no topics in the outline yet.
 - [ ] Add moving work in and out to the outline: importing glTF and USD, and exporting glTF, USD, and RIB.
       Release 0.4.0 exports all three, and Games needs the glTF topic.
-- [ ] The glass workshop, once Materials is written, and the short animation workshop.
+- [ ] The glass workshop, which only needed Materials, and the short animation workshop.
 - [ ] **Recipes**, collected while writing the chapters.
 - [ ] A glossary and an index. Mark index terms from the first chapter on, since adding them to finished
       pages means reading the whole book again.

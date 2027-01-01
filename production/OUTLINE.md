@@ -18,8 +18,11 @@ Each line under a chapter is one topic, and so one spread. A workshop can take s
    - Names, groups and shared shapes: **drafted**
    - Curves: **drafted**
    - The four views: **drafted**
-4. **Materials**: giving a mesh a material; a material for some of its faces; images and texture sets;
-   building a pattern
+4. **Materials** (opening drafted)
+   - Giving a mesh a material: **drafted**
+   - A material for some of its faces: **drafted**
+   - Images and texture sets: **drafted**
+   - Building a pattern: **drafted**
 5. **Light**
 6. **Camera**
 7. **Animation**: keys and the timeline; the graph editor
@@ -42,6 +45,7 @@ These hold for release 0.4.0.
 - A smooth mesh with few sides renders with black slivers or patches where its faces turn away from the
   camera. A view doesn't show them. Add sides, or leave the mesh flat.
 - A curve made in the editor has four points and no way to add more. It renders white, and can't wear a material.
+- Colors can be painted on faces only from the console, and UVs laid out only from a script.
 - Creases have no effect in a view or a render, because nothing in the editor subdivides a mesh.
 
 ## Next

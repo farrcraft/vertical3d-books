@@ -1,0 +1,58 @@
+{
+  "assigned.png": {
+    "from": "2d026bf3c4750e34d97283e082827f5dd95584793d8adb89dff9434af8f56d00",
+    "image": "ad7e95e988df11c41ae794136ffec6dcba2d32623c8f4b69f791a2eb1ffa9ef3"
+  },
+  "coat.png": {
+    "from": "1cd98339aa2fc3c6071fb2710715770e3cf47b55a5e10094c979f02c5c465edb",
+    "image": "daa7fc2d1fe360002b68f8db75e54a6073e51403d46d9898d1b070fa9b613f75"
+  },
+  "fuzz.png": {
+    "from": "807ffc46bd4f78999499601b94ae1aaa846d1f155cd86d1ae4375bfbf50250b7",
+    "image": "6e99aed38e2c137b685bff113bb5599f0685ccc9ce04592734b45ee604fa8ed5"
+  },
+  "glass.png": {
+    "from": "3362ecb5c890a40e4018d06efd90d3ff4e173f77da546b76e9154fe93e107d8e",
+    "image": "44bcebe04bbddd61f961d76bf5113ff8b9fbbf677c832a9603bd222956c92981"
+  },
+  "glow.png": {
+    "from": "2ed014a562fee1c9589ed5be4ffd1a1db2f2538d05a1a784726f292de2432ecd",
+    "image": "eb59c553265fa54acecfc989ecbd5a15cc695442f7d24ee171ab13781718dec5"
+  },
+  "metal-dull.png": {
+    "from": "b88e0ac467971d31602d92b4a27faf7566831b5da650d973f886a0664178b9ce",
+    "image": "54d409b8cb2035f1243925deee449b35667d09068195fa8902f6cde012b5a47e"
+  },
+  "metal-middle.png": {
+    "from": "e2ac3aebac458e3c5fef1c8bf26f5552c7d70131ebb905b697b503826e0c9cbe",
+    "image": "1ae020e3eef8f5b1553367c08db5484ea395d61f2526685919228709507c0114"
+  },
+  "metal-shiny.png": {
+    "from": "41cca9d99e55e50135e41ac79567e86f97e9372b3e82eef0e402111923aa159d",
+    "image": "8a1eeea6968a37c3b7a32c061791400a15e9919d9fccd74f0d22478b570606d6"
+  },
+  "new.png": {
+    "from": "37e82c0c4542def8e5b6bec3bc8b30608428781548eb007f182963355cb3f57e",
+    "image": "7fb6350f36464360e66a9ab3e35c70416907931b914be069286adf2dda9160e3"
+  },
+  "plain-dull.png": {
+    "from": "e1d452cef3813ab36c79a9c5d0da9ec418cdcb9e038129d87a0d51a5c13acffe",
+    "image": "70bdd07e9b919d970dc0ff563e52659e09e9b9f6a1297b3f6eea2d7744aed70b"
+  },
+  "plain-middle.png": {
+    "from": "16b5caccea3d3b8be98cbfecdc5d57afe73a9416cde79413a0605d8c5f63d705",
+    "image": "d4eb96a6dff594766ac3336a1e6440004f64db8a9c25cadedb940bd156426a71"
+  },
+  "plain-shiny.png": {
+    "from": "ed9a3d917ab026c486706dabf74f5876f1ef6cb2a9b154a7109e5256c1e1bee0",
+    "image": "c3fc240fe1b098300e412a701ae593ecb03d8929e3abe2e75219a2ce1d68328a"
+  },
+  "select.png": {
+    "from": "143cf070659bf2b788d241628a06952212cc76ae72a793808fde61bd84c12b59",
+    "image": "8a1e90cb91067876a40f737de39affdae9a08f87933f33529821c57a81b9b5c0"
+  },
+  "workspace.png": {
+    "from": "329c9614a00ce836e0e3e4b1cd7e887e83b490df66e4580f91c41820d83dbe7b",
+    "image": "573550100ddd03d8ffcbcc4ed906885524e39b7bc5eb3a1fca4f2fc30dc05950"
+  }
+}
