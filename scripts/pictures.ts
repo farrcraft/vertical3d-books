@@ -167,7 +167,7 @@ function relight(exported: string, picture: Render): string {
         return exported
             .replace(/^Format .*$/m, `Format ${picture.size[0]} ${picture.size[1]} 1`)
             .replace(/^PixelSamples .*$/m, `PixelSamples ${samples} ${samples}`)
-            .replace(/^ScreenWindow .*\n/m, '');
+            .replace(/^ScreenWindow .*\r?\n/m, '');
     }
     const objects = world.replace(/^LightSource .*$/gm, '').replace(NO_MATERIAL, SURFACE);
     return [

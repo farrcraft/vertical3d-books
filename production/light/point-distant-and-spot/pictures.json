@@ -1,0 +1,46 @@
+{
+  "cone-default.png": {
+    "from": "6fdb16ba3a638ffd116b53beca7992aa162404aa7c8d437e45d0cdce9cc2dc86",
+    "image": "d74f433565652d7bd8596fef4f2d00b2cd4824d8b3db516fb385f66499449568"
+  },
+  "cone-narrow.png": {
+    "from": "4258441de83b82e3cc3234479b34bf8bbec99814339190c2b67ede66c102d6a6",
+    "image": "458d69ded034db2d173bf11306ff1b210a27916720b5b2bf3db7239c32923ebb"
+  },
+  "distant.png": {
+    "from": "82f4e7f8df427666a764ee5c7f95b2c484a8217e448dee6ff09eaba42dcd41a9",
+    "image": "f39546d45cfe37b2239b367fa060c5c2a27e08334581c010865033a9ddccb494"
+  },
+  "drawn.png": {
+    "from": "fb98e571f217bb96839bb0651871861b92063b33f04e5beb11e959bcc99f4479",
+    "image": "38182a4900cfbf39798bf5d36bc8a5d55f4793522d77ea412d5ce607f9ea65fa"
+  },
+  "edge-none.png": {
+    "from": "40dc8db2d5bf5ff5dc62eb708861b9c0d7b684a92fb15a506554d6d06e99e444",
+    "image": "d45722330dbc3ad8184b517297125840586d780f9b2223940be8afb31fa6ff6b"
+  },
+  "edge-soft.png": {
+    "from": "317985bc5df89c3130ec99eef22b419da38de1be57827261e673e320f88bd5e2",
+    "image": "660a93f11c8fefff7e02eb73341ae5ea50153d0c18e2f423127edc44b043b5c0"
+  },
+  "far-brighter.png": {
+    "from": "a508bf32715272f014524d5fc200621c9cb0b563d22dc211a7c6949f9eb9ea7e",
+    "image": "43af02027e79ac03271f3fb005c6f2a7de607d1f8c6c4e528a97bfdecef10dc9"
+  },
+  "far.png": {
+    "from": "24a88c472a44e46b484f6887c65edd5bab3a924ddf027816994b9d5d4579a02a",
+    "image": "e41e596cf1ab0dfdbef74c7a8fc19f0c26c508e1d7c45b0dc8f31aa17734c5c7"
+  },
+  "near.png": {
+    "from": "90ad08a17d77b6066e25a3d01136b97fd37e9cf8c2c0eee9c71b1f97afff33bd",
+    "image": "2c86435799c775d2843c39a0fb533d209aba228618d1a152575e1d295694bff5"
+  },
+  "point.png": {
+    "from": "66bf35fdaccf7c3dd37eff6d5d8bcefe032cc56b69c4b7344225df7568bb1f94",
+    "image": "679b5b1eced590dfedd31669470ccf0eae51afe219431806701e4f85aaeebb2c"
+  },
+  "spot.png": {
+    "from": "de6bf9247d635dec85e69ec714edb18dc32ee76ff254b20b2c1b5c831d8f3701",
+    "image": "4d36492c72e9925dba99f3862408987df59befe25ad3f090cdc0e51f1639bf90"
+  }
+}

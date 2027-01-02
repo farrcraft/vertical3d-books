@@ -13,8 +13,8 @@
     alt: "An orange robot waves from among a teal bottle, a tumbler with an orange straw, and a wedge of yellow cheese, all as big as it is.",
   ),
   about: [
-    This is a preview. It has the first four chapters, Getting started, Modeling, The scene, and Materials,
-    and a workshop. The later chapters, such as light, camera, and animation, aren't written yet. Until they
+    This is a preview. It has the first five chapters, Getting started, Modeling, The scene, Materials, and
+    Light, and a workshop. The later chapters, such as camera, animation, and rendering, aren't written yet. Until they
     are, the manual at #address(manual) covers those parts of the program.
   ],
 )
@@ -41,5 +41,11 @@
 #include "materials/a-material-for-some-of-its-faces/topic.typ"
 #include "materials/images-and-texture-sets/topic.typ"
 #include "materials/building-a-pattern/topic.typ"
+
+#include "light/chapter.typ"
+#include "light/point-distant-and-spot/topic.typ"
+#include "light/placing-and-aiming/topic.typ"
+#include "light/key-fill-and-rim/topic.typ"
+#include "light/soft-shadows/topic.typ"
 
 #include "workshops/still-life/topic.typ"
