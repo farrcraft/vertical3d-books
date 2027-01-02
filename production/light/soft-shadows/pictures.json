@@ -1,0 +1,50 @@
+{
+  "camera-light.png": {
+    "from": "aa0be93589d4b94ab026b4c88e01e3700ebb94c46dec0c7b31d4a8c282beb8c3",
+    "image": "300b9f7c76ed827bcf54ae784c640ae843ee2444395cde86cc7652e7d65e798a"
+  },
+  "dark-light.png": {
+    "from": "44d5f4a9ca7498ffaa828a688d14dd467fb38d82c5ae1adfeea96d84dc588b5f",
+    "image": "1a92d6cdeb249fa82590d5a1bc3ea2b9a34f95b05cf0380fd9c6acb53fcd4a2c"
+  },
+  "finished.png": {
+    "from": "c0cb452cba992af0b50b38f6955bb64d202b6caadc2c04c3bbe0307411516daf",
+    "image": "84e3ec1430af0fc3dcc30668c6bdf4b56b05001b3c854a1520fc36013280c859"
+  },
+  "in-the-frame.png": {
+    "from": "b881ec45353fc76f4765467c518e1661e4b43a1576033bf674e25057ae51c556",
+    "image": "7a6fc84cae0bbc5fd2bc271784904d22dc1b37d89f5e4d64b373acc67e38eaff"
+  },
+  "panel.png": {
+    "from": "aa1c5bbaf31c12d938d066d5e23637abd5a1deb1fe6e242ef3d1e6efaad2481e",
+    "image": "2030801821ebbbf5f2dd273a9036a015fdf52cfeb12a029ecc4021e370c9f1a3"
+  },
+  "size-large.png": {
+    "from": "1e2a4bc96d6efdc1e93184fb12d9ea3fb61b6322d44b2c89bf057833668316d5",
+    "image": "615e89718faeb863758da7c3a763ff158d9126e8394278c55304ef5f236c60b9"
+  },
+  "size-middle.png": {
+    "from": "ae70fab374a5df6bda4e3549a8ba871e47f9616356783422a473e7218282f917",
+    "image": "94d8d5951f58564961c04adfbc829d3b8bd395286f2415ec0a20130bcfd53fff"
+  },
+  "size-none.png": {
+    "from": "f00bfa0e689cf97d2b829a77bf15c7ff80d36864ac606a4bd892185dc3fbf209",
+    "image": "c296231053d689fe418e272dd4045e2e1702479606197db696c081e20c11ad68"
+  },
+  "size-small.png": {
+    "from": "b14f1dac7ee8b99002449572a1a6d5b4bedd458c79c72296ac586dde40a5dba3",
+    "image": "8bf4cbd0da4904c3cc02feb4843b53df2d30086c38b017f09c27571e3353e132"
+  },
+  "sky-too-wide.png": {
+    "from": "5fc46be4bd5d3cd5282696e9ca8163f63c78f89dbc1d220703a5b9757a54309f",
+    "image": "e8fc4751b2a9927c16be70b8ae6faff4fb2c450ee5fcda92c0ef1f796657eb80"
+  },
+  "sky.png": {
+    "from": "d56070f8601fa93d2e75941ddda5466e566ebec7522c7373fad311732e7ff4e1",
+    "image": "ed4de7c19c33b95dcc2fbe0af9c4ed198886edfa7e290915336f4df6e02513e0"
+  },
+  "sun-and-sky.png": {
+    "from": "4ae0d98d03a46d087644a933569bb2db761d45ece8df43c52b68f96b52d89931",
+    "image": "8f8d28350e537bcf4a506b8712b0cd3be8b51de534388338d7559ac684def35b"
+  }
+}

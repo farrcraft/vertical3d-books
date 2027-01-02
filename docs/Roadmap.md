@@ -41,7 +41,7 @@ The print PDF stays out of releases until milestone 5, so nobody prints from an 
 
 ## 4. The rest of Production
 
-- [ ] **Light**, **Camera**, **Animation**, **Characters**, and **Rendering**, in that order. Light and Camera have no topics in the outline yet.
+- [ ] **Camera**, **Animation**, **Characters**, and **Rendering**, in that order. Camera has no topics in the outline yet.
 - [ ] Add moving work in and out to the outline: importing glTF and USD, and exporting glTF, USD, and RIB.
       Release 0.4.0 exports all three, and Games needs the glTF topic.
 - [ ] The glass workshop, which only needed Materials, and the short animation workshop.

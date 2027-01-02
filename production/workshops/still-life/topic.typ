@@ -30,9 +30,9 @@
     ],
     {
       annotated(fill: ink, image("images/plan.png", alt: "The still life from above, with the bottle at the back left, the tumbler at the back right, and the board in front."), (
-        ((0.17, 0.2), (0.13, 0.1), [bottle]),
-        ((0.7, 0.2), (0.62, 0.1), [tumbler]),
-        ((0.29, 0.79), (0.29, 0.9), [board]),
+        ((0.18, 0.28), (0.13, 0.1), [bottle]),
+        ((0.68, 0.23), (0.68, 0.1), [tumbler]),
+        ((0.33, 0.8), (0.33, 0.9), [board]),
         ((0.46, 0.7), (0.5, 0.91), [cheese]),
       ))
       caption([From above.], [The tall things are at the back. The cheese stands partly in front of the bottle, so the

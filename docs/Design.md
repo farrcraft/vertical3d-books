@@ -104,6 +104,7 @@ These hold for release 0.4.0. Each has a workaround in place, and is worth raisi
 | A command that checks a curve's Ribbons, or sets its Width | The curve is exported as USD and imported again, which turns Ribbons on. Its scale makes it wider |
 | A command that chooses a material or a pattern node | Selecting an item chooses the material in its first slot. A node can't be chosen, so its Node tab stays empty |
 | A command that moves the pattern graph, or opens its Add tab | The nodes are placed around the middle, and the area is made wide enough for them |
+| A command that clears **Shown in renders** | The picture's script leaves the item out |
 | Hiding a group's box | Models are left ungrouped, unless the picture is about groups |
 
 ## Changing the release

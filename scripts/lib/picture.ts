@@ -45,6 +45,8 @@ export interface FixedView {
     zoom?: number;
     /** Whether the view is orthographic, as every one but Perspective is. */
     orthographic?: boolean;
+    /** The field of view in degrees, for a view that isn't orthographic. */
+    fov?: number;
 }
 
 /** A scene built in the editor, exported as RIB, relit here and rendered by moya. */
